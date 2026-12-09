@@ -1,0 +1,16 @@
+{
+  "row_count": 756,
+  "all_retained_csv_strings_unchanged": true,
+  "figures_byte_identical": true,
+  "figure_sha256": {
+    "lag_one.png": "44573f8eaa312cdb94ab4d52efe527d86bb792ce0a2dc76a414e625abadf1559",
+    "sensitivity_profile.png": "c805d9990350d07b25a3f114edbe4ea9460206c63344ff424774fb4239aa0d4f",
+    "three_metrics.png": "fec06efeadf5008278ce09278139d7aa9de6ba9e040649730ee7cf3dc1d82bf3"
+  },
+  "numerical_experiments_recomputed": false,
+  "new_column_unique_values": {
+    "r_sum_1_10": 691,
+    "error_sum_ratio": 708
+  },
+  "removed_column": "positive_lag_correlation_sum"
+}

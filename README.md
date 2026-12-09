@@ -45,7 +45,7 @@ Each stage gets its own code package and README under `src/qsp_finite_precision/
 | 1 | [stage1/](src/qsp_finite_precision/stage1/README.md) | **Part A:** forward evaluator. **Part B:** pyqsp comparisons and solver-convention validation. | Complete for pinned Python packages; MATLAB source mapping documented |
 | 2 | [stage2/](src/qsp_finite_precision/stage2/README.md) | Target polynomials, solver phases, metadata, data, and graphs | Python deliverables complete: 21 cases; original MATLAB unable to complete; supervisor checkpoint pending |
 | 3 | [stage3.py](src/qsp_finite_precision/stage3.py) · [experiment guide](experiments/stage3/README.md) | Quantization schemes; rounded phases in `data/quantized/` | Experimental implementation and run complete; supervisor checkpoint pending |
-| 4 | [exploratory measurements](results/stage3/measurements.csv) | Error measurements; tables in `results/` | Partial: sampled metrics saved; autocorrelation, sensitivity and high-precision checks remain |
+| 4 | [measurement guide](experiments/stage4/README.md) | Three error metrics, autocorrelations, sensitivity and high-precision checks; [joined table](results/stage4/measurements.csv) | Measured and internally reviewed; final workflow review, supervisor review and MATLAB cross-check pending |
 | 5 | `src/qsp_finite_precision/stage5/` (planned) | Scaling analysis and plots; final writing in `report/` | Pending |
 
 ### Stage 1 quick start
@@ -104,7 +104,7 @@ For the pyqsp degree-500 cosine case at 16 bits, sampled maximum unitary errors 
 
 The [rounding diagnostics](figures/stage3/rounding_diagnostics.png) show how each method changes individual and cumulative phase errors; the [precision sweep](figures/stage3/precision_sweep.png) compares bit depths on fixed phase lists. Across all 756 configurations, sigma-delta cumulative errors stayed within half a grid step. All 126 matching case/solver/scheme groups had smaller sampled maximum unitary error at 32 bits than at 12 bits. See the [core Stage 3 checklist and interpretation](experiments/stage3/README.md#stage-3-requirement-check) and [saved verification receipt](results/stage3/verification.json).
 
-The three Stage 3 tests and saved-output verifier passed, and a same-environment rerun reproduced phase JSON files and the CSV byte for byte. Full Stage 4 still needs autocorrelations, sensitivity profiles and 30-digit spot checks; Stage 5 analysis and the report remain open. The experimental run does not imply review approval.
+The three Stage 3 tests and saved-output verifier passed, and a same-environment rerun reproduced phase JSON files and the CSV byte for byte. Stage 4 now has audited global/application metrics and autocorrelations for all 756 configurations, 54 sensitivity configurations, 36 high-precision configurations and a [joined results table with verification](experiments/stage4/README.md). Stage 4 is measured and internally reviewed; final workflow acceptance, supervisor review and the original MATLAB cross-check remain pending. Stage 5 analysis and the report remain open.
 
 ## Repository layout
 

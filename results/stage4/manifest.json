@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "algorithm": "SHA256",
+  "excludes": [
+    "manifest.json (self-reference)",
+    "__pycache__"
+  ],
+  "artifacts": {
+    "experiments/stage4/assemble.py": "d966bb00ae77a05bec8fd516c3380a2425b86d0aa06dd30a284be077eb1ee316",
+    "experiments/stage4/audit_metrics.py": "ef5827567959ad2c2f0207d98aa7f2a25e6d5aa2cb85f2689805f0b7adb93e11",
+    "experiments/stage4/README.md": "896560f769993f36f0db325521a937c1a18853a693f6127ee45472573e5e57fe",
+    "experiments/stage4/README_metrics.md": "f3be2af8f62babad5502ed44462d58061021672643a58c5a0d42099f5963ca51",
+    "experiments/stage4/README_sensitivity_precision.md": "d05288eff4b70b3309c92d26ba2b0d35d496703eda33152dec428ef25ebc4b1b",
+    "experiments/stage4/sensitivity_precision.py": "54b9331b2c21c262ebcffdee2aa5847a9f5516da0ad34900836eea35cb875480",
+    "figures/stage4/lag_one.png": "44573f8eaa312cdb94ab4d52efe527d86bb792ce0a2dc76a414e625abadf1559",
+    "figures/stage4/sensitivity_profile.png": "c805d9990350d07b25a3f114edbe4ea9460206c63344ff424774fb4239aa0d4f",
+    "figures/stage4/three_metrics.png": "fec06efeadf5008278ce09278139d7aa9de6ba9e040649730ee7cf3dc1d82bf3",
+    "notes/Assignment Alignment.md": "93049a69ef5cd887ddfdcc533ba55c2d4cd68e8b48757925066caa3b7556f49d",
+    "notes/Research Log.md": "31d22343d0b8eeadb1f6308a184e15c400e84600dfed660bfe231af601dbf68c",
+    "notes/Roadmap.md": "6b3782e52925f4f9c47ac88acafe1077248b0ff08e796fdddd1c75ca8b8f4670",
+    "README.md": "e545842fbe2e298fa07ab7952c72a7b2c6885012806b55003a94b5c12a5252d9",
+    "results/stage4/audited_measurements.csv": "693de1e12d75d04000c3912841d9f2ca1d19fd195f499caf71218449d8677b39",
+    "results/stage4/autocorrelations.npz": "a550b4c0deba37a5bed3517033cbf426b69264b1872a6392738f8b7b0f06899e",
+    "results/stage4/figure_inspection.json": "edd78c4f717520e809b310159ebf9ab7c6f8725a371bcaa3f7ddf4c8d587a42a",
+    "results/stage4/high_precision_checks.csv": "697aa112304894530af4781d5df145ecd70d9acff62877a2dd865b5791aa5404",
+    "results/stage4/lag_summary_validation.json": "a17b27f0f4e704c097266e904a133060eace85412477d49c52e63b77c4a9ea5e",
+    "results/stage4/measurements.csv": "de5d22e62de9dbbfb6e4a2c2fb38b417e9d6daaf23ad6668939b39dd0cb9f31f",
+    "results/stage4/metrics_audit.json": "91c04daeea5648648961ffd75cc6ab9a10f9050300c820ad907846fba16f9e9a",
+    "results/stage4/metrics_validation.json": "6efa858ce2f9fe2eb8d960bd3175911619795b3881aba86bc39992ccc2aa7872",
+    "results/stage4/sensitivity_precision_metadata.json": "a18ea5a49859e871f6ce1aa8e51d3c7a89aa7cbf29c3bf616e199f5505554c6b",
+    "results/stage4/sensitivity_precision_validation.json": "d53432200345a75d800d5660ebc4985a8876e6e8cd7c5c97f6ee585d705db187",
+    "results/stage4/sensitivity_precision_validation.txt": "b19958cab51c8c07707f32f69dbc17bb768e3c1df4b31ee91d428611125492fb",
+    "results/stage4/sensitivity_profiles.npz": "03a84d76d6e3b248e0219de622444c50c3095b95e8b33644d0c93f936589db75",
+    "results/stage4/verification.json": "72c96f87802a15e31a242c3fde01bfdf7dcf984b7b44e8af5c0aa7a878765093",
+    "src/qsp_finite_precision/stage4_correlations.py": "6e730d5eb985099960b90f4671277e2893afed0294f1f9f4bc843ebcc5041266",
+    "tests/stage4/test_assembly.py": "f0124d81bca7edbca854bd595b7c70380730337f77eb4a1c0c3d14bea09f455e",
+    "tests/stage4/test_correlations.py": "c286e922119d8fa9865d91cb080be506df31e7db125021ac582652d57bc29744",
+    "tests/stage4/test_sensitivity_precision.py": "b20e85544d386ac3acf625cd428c76bfb58b9402a920a5359a62a9744aa5c25d"
+  }
+}

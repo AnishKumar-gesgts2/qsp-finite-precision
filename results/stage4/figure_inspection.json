@@ -1,0 +1,23 @@
+{
+  "method": "Opened each PNG with view_image and reviewed rendered output",
+  "images": [
+    {
+      "path": "figures/stage4/lag_one.png",
+      "sha256": "44573f8eaa312cdb94ab4d52efe527d86bb792ce0a2dc76a414e625abadf1559",
+      "inspected": true,
+      "observation": "Opened full image: title, axes and scheme labels legible; dots and median bars visible; scope caveat visible."
+    },
+    {
+      "path": "figures/stage4/three_metrics.png",
+      "sha256": "fec06efeadf5008278ce09278139d7aa9de6ba9e040649730ee7cf3dc1d82bf3",
+      "inspected": true,
+      "observation": "Opened full image: all three panels, scales and legend readable; title explicitly identifies 16-bit pyqsp cosine and varying target time."
+    },
+    {
+      "path": "figures/stage4/sensitivity_profile.png",
+      "sha256": "c805d9990350d07b25a3f114edbe4ea9460206c63344ff424774fb4239aa0d4f",
+      "inspected": true,
+      "observation": "Opened revised full image: complete two-line title and TV=9.74912 visible; phase indices, real/imaginary curves and readout label legible."
+    }
+  ]
+}

@@ -18,6 +18,8 @@ Return to [[Learning Path]]. Reading, discussing, and independently solving are 
 | [[11 - Error Bounds and Correlations]] | ☐ | ☐ | ☐ | |
 | [[12 - Sigma Delta and Sensitivity]] | ☐ | ☐ | ☐ | |
 | [[13 - Designing and Interpreting Experiments]] | ☐ | ☐ | ☐ | |
+| [[14 - Measuring the Realized Error]] | ☐ | ☐ | ☐ | |
+| [[15 - Reading the Stage 4 Results]] | ☐ | ☐ | ☐ | |
 
 ## Current position
 

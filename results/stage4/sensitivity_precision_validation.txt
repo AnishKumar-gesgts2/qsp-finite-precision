@@ -1,0 +1,12 @@
+test_constant_policy (test_correlations.Correlations.test_constant_policy) ... ok
+test_hand_calculation (test_correlations.Correlations.test_hand_calculation) ... ok
+test_invalid (test_correlations.Correlations.test_invalid) ... ok
+test_offset_scale_and_alternation (test_correlations.Correlations.test_offset_scale_and_alternation) ... ok
+test_saved_artifacts (test_correlations.Correlations.test_saved_artifacts) ... ok
+test_every_phase_small_interior (test_sensitivity_precision.SensitivityPrecisionTests.test_every_phase_small_interior) ... ok
+test_saved_profiles_and_precision (test_sensitivity_precision.SensitivityPrecisionTests.test_saved_profiles_and_precision) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.487s
+
+OK

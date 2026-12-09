@@ -1,0 +1,12 @@
+{
+  "command": "python -m unittest discover -s tests/stage4 -v",
+  "exit_code": 0,
+  "sha256": {
+    "experiments/stage4/sensitivity_precision.py": "54b9331b2c21c262ebcffdee2aa5847a9f5516da0ad34900836eea35cb875480",
+    "experiments/stage4/README_sensitivity_precision.md": "d05288eff4b70b3309c92d26ba2b0d35d496703eda33152dec428ef25ebc4b1b",
+    "tests/stage4/test_sensitivity_precision.py": "b20e85544d386ac3acf625cd428c76bfb58b9402a920a5359a62a9744aa5c25d",
+    "pyproject.toml": "6ec4e48820a383f688858d7ee20e36a48b4f07465c03a6fc6f4b18707e190e06",
+    "results/stage4/sensitivity_precision_metadata.json": "a18ea5a49859e871f6ce1aa8e51d3c7a89aa7cbf29c3bf616e199f5505554c6b",
+    "results/stage4/sensitivity_precision_validation.txt": "b19958cab51c8c07707f32f69dbc17bb768e3c1df4b31ee91d428611125492fb"
+  }
+}

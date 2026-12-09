@@ -1,0 +1,3533 @@
+{
+  "mpmath": "1.3.0",
+  "numpy": "2.4.6",
+  "selection": [
+    {
+      "id": "cosine_d0010_pyqsp_32_nearest",
+      "purpose": "sensitivity",
+      "reason": "family low/middle/high degree; both solvers; all schemes; 32-bit small perturbations",
+      "x": [
+        -1.0,
+        -0.5,
+        0.0,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "id": "cosine_d0010_pyqsp_32_corrected",
+      "purpose": "sensitivity",
+      "reason": "family low/middle/high degree; both solvers; all schemes; 32-bit small perturbations",
+      "x": [
+        -1.0,
+        -0.5,
+        0.0,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "id": "cosine_d0010_pyqsp_32_sigma_delta",
+      "purpose": "sensitivity",
+      "reason": "family low/middle/high degree; both solvers; all schemes; 32-bit small perturbations",
+      "x": [
+        -1.0,
+        -0.5,
+        0.0,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "id": "cosine_d0010_python_qsppack_32_nearest",
+      "purpose": "sensitivity",
+      "reason": "family low/middle/high degree; both solvers; all schemes; 32-bit small perturbations",
+      "x": [
+        -1.0,
+        -0.5,
+        0.0,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "id": "cosine_d0010_python_qsppack_32_corrected",
+      "purpose": "sensitivity",
+      "reason": "family low/middle/high degree; both solvers; all schemes; 32-bit small perturbations",
+      "x": [
+        -1.0,
+        -0.5,
+        0.0,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "id": "cosine_d0010_python_qsppack_32_sigma_delta",
+      "purpose": "sensitivity",
+      "reason": "family low/middle/high degree; both solvers; all schemes; 32-bit small perturbations",
+      "x": [
+        -1.0,
+        -0.5,
+        0.0,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "id": "cosine_d0080_pyqsp_32_nearest",
+      "purpose": "sensitivity",
+      "reason": "family low/middle/high degree; both solvers; all schemes; 32-bit small perturbations",
+      "x": [
+        -1.0,
+        -0.5,
+        0.0,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "id": "cosine_d0080_pyqsp_32_corrected",
+      "purpose": "sensitivity",
+      "reason": "family low/middle/high degree; both solvers; all schemes; 32-bit small perturbations",
+      "x": [
+        -1.0,
+        -0.5,
+        0.0,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "id": "cosine_d0080_pyqsp_32_sigma_delta",
+      "purpose": "sensitivity",
+      "reason": "family low/middle/high degree; both solvers; all schemes; 32-bit small perturbations",
+      "x": [
+        -1.0,
+        -0.5,
+        0.0,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "id": "cosine_d0080_python_qsppack_32_nearest",
+      "purpose": "sensitivity",
+      "reason": "family low/middle/high degree; both solvers; all schemes; 32-bit small perturbations",
+      "x": [
+        -1.0,
+        -0.5,
+        0.0,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "id": "cosine_d0080_python_qsppack_32_corrected",
+      "purpose": "sensitivity",
+      "reason": "family low/middle/high degree; both solvers; all schemes; 32-bit small perturbations",
+      "x": [
+        -1.0,
+        -0.5,
+        0.0,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "id": "cosine_d0080_python_qsppack_32_sigma_delta",
+      "purpose": "sensitivity",
+      "reason": "family low/middle/high degree; both solvers; all schemes; 32-bit small perturbations",
+      "x": [
+        -1.0,
+        -0.5,
+        0.0,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "id": "cosine_d0500_pyqsp_32_nearest",
+      "purpose": "sensitivity",
+      "reason": "family low/middle/high degree; both solvers; all schemes; 32-bit small perturbations",
+      "x": [
+        -1.0,
+        -0.5,
+        0.0,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "id": "cosine_d0500_pyqsp_32_corrected",
+      "purpose": "sensitivity",
+      "reason": "family low/middle/high degree; both solvers; all schemes; 32-bit small perturbations",
+      "x": [
+        -1.0,
+        -0.5,
+        0.0,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "id": "cosine_d0500_pyqsp_32_sigma_delta",
+      "purpose": "sensitivity",
+      "reason": "family low/middle/high degree; both solvers; all schemes; 32-bit small perturbations",
+      "x": [
+        -1.0,
+        -0.5,
+        0.0,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "id": "cosine_d0500_python_qsppack_32_nearest",
+      "purpose": "sensitivity",
+      "reason": "family low/middle/high degree; both solvers; all schemes; 32-bit small perturbations",
+      "x": [
+        -1.0,
+        -0.5,
+        0.0,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "id": "cosine_d0500_python_qsppack_32_corrected",
+      "purpose": "sensitivity",
+      "reason": "family low/middle/high degree; both solvers; all schemes; 32-bit small perturbations",
+      "x": [
+        -1.0,
+        -0.5,
+        0.0,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "id": "cosine_d0500_python_qsppack_32_sigma_delta",
+      "purpose": "sensitivity",
+      "reason": "family low/middle/high degree; both solvers; all schemes; 32-bit small perturbations",
+      "x": [
+        -1.0,
+        -0.5,
+        0.0,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "id": "sine_d0011_pyqsp_32_nearest",
+      "purpose": "sensitivity",
+      "reason": "family low/middle/high degree; both solvers; all schemes; 32-bit small perturbations",
+      "x": [
+        -1.0,
+        -0.5,
+        0.0,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "id": "sine_d0011_pyqsp_32_corrected",
+      "purpose": "sensitivity",
+      "reason": "family low/middle/high degree; both solvers; all schemes; 32-bit small perturbations",
+      "x": [
+        -1.0,
+        -0.5,
+        0.0,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "id": "sine_d0011_pyqsp_32_sigma_delta",
+      "purpose": "sensitivity",
+      "reason": "family low/middle/high degree; both solvers; all schemes; 32-bit small perturbations",
+      "x": [
+        -1.0,
+        -0.5,
+        0.0,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "id": "sine_d0011_python_qsppack_32_nearest",
+      "purpose": "sensitivity",
+      "reason": "family low/middle/high degree; both solvers; all schemes; 32-bit small perturbations",
+      "x": [
+        -1.0,
+        -0.5,
+        0.0,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "id": "sine_d0011_python_qsppack_32_corrected",
+      "purpose": "sensitivity",
+      "reason": "family low/middle/high degree; both solvers; all schemes; 32-bit small perturbations",
+      "x": [
+        -1.0,
+        -0.5,
+        0.0,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "id": "sine_d0011_python_qsppack_32_sigma_delta",
+      "purpose": "sensitivity",
+      "reason": "family low/middle/high degree; both solvers; all schemes; 32-bit small perturbations",
+      "x": [
+        -1.0,
+        -0.5,
+        0.0,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "id": "sine_d0081_pyqsp_32_nearest",
+      "purpose": "sensitivity",
+      "reason": "family low/middle/high degree; both solvers; all schemes; 32-bit small perturbations",
+      "x": [
+        -1.0,
+        -0.5,
+        0.0,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "id": "sine_d0081_pyqsp_32_corrected",
+      "purpose": "sensitivity",
+      "reason": "family low/middle/high degree; both solvers; all schemes; 32-bit small perturbations",
+      "x": [
+        -1.0,
+        -0.5,
+        0.0,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "id": "sine_d0081_pyqsp_32_sigma_delta",
+      "purpose": "sensitivity",
+      "reason": "family low/middle/high degree; both solvers; all schemes; 32-bit small perturbations",
+      "x": [
+        -1.0,
+        -0.5,
+        0.0,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "id": "sine_d0081_python_qsppack_32_nearest",
+      "purpose": "sensitivity",
+      "reason": "family low/middle/high degree; both solvers; all schemes; 32-bit small perturbations",
+      "x": [
+        -1.0,
+        -0.5,
+        0.0,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "id": "sine_d0081_python_qsppack_32_corrected",
+      "purpose": "sensitivity",
+      "reason": "family low/middle/high degree; both solvers; all schemes; 32-bit small perturbations",
+      "x": [
+        -1.0,
+        -0.5,
+        0.0,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "id": "sine_d0081_python_qsppack_32_sigma_delta",
+      "purpose": "sensitivity",
+      "reason": "family low/middle/high degree; both solvers; all schemes; 32-bit small perturbations",
+      "x": [
+        -1.0,
+        -0.5,
+        0.0,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "id": "sine_d0499_pyqsp_32_nearest",
+      "purpose": "sensitivity",
+      "reason": "family low/middle/high degree; both solvers; all schemes; 32-bit small perturbations",
+      "x": [
+        -1.0,
+        -0.5,
+        0.0,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "id": "sine_d0499_pyqsp_32_corrected",
+      "purpose": "sensitivity",
+      "reason": "family low/middle/high degree; both solvers; all schemes; 32-bit small perturbations",
+      "x": [
+        -1.0,
+        -0.5,
+        0.0,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "id": "sine_d0499_pyqsp_32_sigma_delta",
+      "purpose": "sensitivity",
+      "reason": "family low/middle/high degree; both solvers; all schemes; 32-bit small perturbations",
+      "x": [
+        -1.0,
+        -0.5,
+        0.0,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "id": "sine_d0499_python_qsppack_32_nearest",
+      "purpose": "sensitivity",
+      "reason": "family low/middle/high degree; both solvers; all schemes; 32-bit small perturbations",
+      "x": [
+        -1.0,
+        -0.5,
+        0.0,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "id": "sine_d0499_python_qsppack_32_corrected",
+      "purpose": "sensitivity",
+      "reason": "family low/middle/high degree; both solvers; all schemes; 32-bit small perturbations",
+      "x": [
+        -1.0,
+        -0.5,
+        0.0,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "id": "sine_d0499_python_qsppack_32_sigma_delta",
+      "purpose": "sensitivity",
+      "reason": "family low/middle/high degree; both solvers; all schemes; 32-bit small perturbations",
+      "x": [
+        -1.0,
+        -0.5,
+        0.0,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "id": "sign_d0011_pyqsp_32_nearest",
+      "purpose": "sensitivity",
+      "reason": "family low/middle/high degree; both solvers; all schemes; 32-bit small perturbations",
+      "x": [
+        -1.0,
+        -0.5,
+        0.0,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "id": "sign_d0011_pyqsp_32_corrected",
+      "purpose": "sensitivity",
+      "reason": "family low/middle/high degree; both solvers; all schemes; 32-bit small perturbations",
+      "x": [
+        -1.0,
+        -0.5,
+        0.0,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "id": "sign_d0011_pyqsp_32_sigma_delta",
+      "purpose": "sensitivity",
+      "reason": "family low/middle/high degree; both solvers; all schemes; 32-bit small perturbations",
+      "x": [
+        -1.0,
+        -0.5,
+        0.0,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "id": "sign_d0011_python_qsppack_32_nearest",
+      "purpose": "sensitivity",
+      "reason": "family low/middle/high degree; both solvers; all schemes; 32-bit small perturbations",
+      "x": [
+        -1.0,
+        -0.5,
+        0.0,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "id": "sign_d0011_python_qsppack_32_corrected",
+      "purpose": "sensitivity",
+      "reason": "family low/middle/high degree; both solvers; all schemes; 32-bit small perturbations",
+      "x": [
+        -1.0,
+        -0.5,
+        0.0,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "id": "sign_d0011_python_qsppack_32_sigma_delta",
+      "purpose": "sensitivity",
+      "reason": "family low/middle/high degree; both solvers; all schemes; 32-bit small perturbations",
+      "x": [
+        -1.0,
+        -0.5,
+        0.0,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "id": "sign_d0081_pyqsp_32_nearest",
+      "purpose": "sensitivity",
+      "reason": "family low/middle/high degree; both solvers; all schemes; 32-bit small perturbations",
+      "x": [
+        -1.0,
+        -0.5,
+        0.0,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "id": "sign_d0081_pyqsp_32_corrected",
+      "purpose": "sensitivity",
+      "reason": "family low/middle/high degree; both solvers; all schemes; 32-bit small perturbations",
+      "x": [
+        -1.0,
+        -0.5,
+        0.0,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "id": "sign_d0081_pyqsp_32_sigma_delta",
+      "purpose": "sensitivity",
+      "reason": "family low/middle/high degree; both solvers; all schemes; 32-bit small perturbations",
+      "x": [
+        -1.0,
+        -0.5,
+        0.0,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "id": "sign_d0081_python_qsppack_32_nearest",
+      "purpose": "sensitivity",
+      "reason": "family low/middle/high degree; both solvers; all schemes; 32-bit small perturbations",
+      "x": [
+        -1.0,
+        -0.5,
+        0.0,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "id": "sign_d0081_python_qsppack_32_corrected",
+      "purpose": "sensitivity",
+      "reason": "family low/middle/high degree; both solvers; all schemes; 32-bit small perturbations",
+      "x": [
+        -1.0,
+        -0.5,
+        0.0,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "id": "sign_d0081_python_qsppack_32_sigma_delta",
+      "purpose": "sensitivity",
+      "reason": "family low/middle/high degree; both solvers; all schemes; 32-bit small perturbations",
+      "x": [
+        -1.0,
+        -0.5,
+        0.0,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "id": "sign_d0499_pyqsp_32_nearest",
+      "purpose": "sensitivity",
+      "reason": "family low/middle/high degree; both solvers; all schemes; 32-bit small perturbations",
+      "x": [
+        -1.0,
+        -0.5,
+        0.0,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "id": "sign_d0499_pyqsp_32_corrected",
+      "purpose": "sensitivity",
+      "reason": "family low/middle/high degree; both solvers; all schemes; 32-bit small perturbations",
+      "x": [
+        -1.0,
+        -0.5,
+        0.0,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "id": "sign_d0499_pyqsp_32_sigma_delta",
+      "purpose": "sensitivity",
+      "reason": "family low/middle/high degree; both solvers; all schemes; 32-bit small perturbations",
+      "x": [
+        -1.0,
+        -0.5,
+        0.0,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "id": "sign_d0499_python_qsppack_32_nearest",
+      "purpose": "sensitivity",
+      "reason": "family low/middle/high degree; both solvers; all schemes; 32-bit small perturbations",
+      "x": [
+        -1.0,
+        -0.5,
+        0.0,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "id": "sign_d0499_python_qsppack_32_corrected",
+      "purpose": "sensitivity",
+      "reason": "family low/middle/high degree; both solvers; all schemes; 32-bit small perturbations",
+      "x": [
+        -1.0,
+        -0.5,
+        0.0,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "id": "sign_d0499_python_qsppack_32_sigma_delta",
+      "purpose": "sensitivity",
+      "reason": "family low/middle/high degree; both solvers; all schemes; 32-bit small perturbations",
+      "x": [
+        -1.0,
+        -0.5,
+        0.0,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "id": "cosine_d0500_pyqsp_28_nearest",
+      "purpose": "precision",
+      "reason": "degree 499/500, 28/32-bit; endpoints, nearest stored x to 0.5 and each saved metric maximum",
+      "x": [
+        1.0,
+        0.9929572395303694,
+        0.9802297558657077,
+        0.49981860909867554,
+        -1.0
+      ]
+    },
+    {
+      "id": "cosine_d0500_pyqsp_28_corrected",
+      "purpose": "precision",
+      "reason": "degree 499/500, 28/32-bit; endpoints, nearest stored x to 0.5 and each saved metric maximum",
+      "x": [
+        1.0,
+        0.9929572395303694,
+        0.9928826045698137,
+        0.49981860909867554,
+        -1.0
+      ]
+    },
+    {
+      "id": "cosine_d0500_pyqsp_28_sigma_delta",
+      "purpose": "precision",
+      "reason": "degree 499/500, 28/32-bit; endpoints, nearest stored x to 0.5 and each saved metric maximum",
+      "x": [
+        1.0,
+        0.49981860909867554,
+        0.15146784660371249,
+        -0.40405624326650047,
+        -1.0
+      ]
+    },
+    {
+      "id": "cosine_d0500_pyqsp_32_nearest",
+      "purpose": "precision",
+      "reason": "degree 499/500, 28/32-bit; endpoints, nearest stored x to 0.5 and each saved metric maximum",
+      "x": [
+        1.0,
+        0.9419403007087906,
+        0.49981860909867554,
+        -1.0
+      ]
+    },
+    {
+      "id": "cosine_d0500_pyqsp_32_corrected",
+      "purpose": "precision",
+      "reason": "degree 499/500, 28/32-bit; endpoints, nearest stored x to 0.5 and each saved metric maximum",
+      "x": [
+        1.0,
+        0.9415176030118773,
+        0.49981860909867554,
+        -1.0
+      ]
+    },
+    {
+      "id": "cosine_d0500_pyqsp_32_sigma_delta",
+      "purpose": "precision",
+      "reason": "degree 499/500, 28/32-bit; endpoints, nearest stored x to 0.5 and each saved metric maximum",
+      "x": [
+        1.0,
+        0.49981860909867554,
+        0.305429408362253,
+        0.21936944200672587,
+        -0.09848609918300341,
+        -1.0
+      ]
+    },
+    {
+      "id": "cosine_d0500_python_qsppack_28_nearest",
+      "purpose": "precision",
+      "reason": "degree 499/500, 28/32-bit; endpoints, nearest stored x to 0.5 and each saved metric maximum",
+      "x": [
+        1.0,
+        0.9929572395303694,
+        0.9802297558657077,
+        0.49981860909867554,
+        -1.0
+      ]
+    },
+    {
+      "id": "cosine_d0500_python_qsppack_28_corrected",
+      "purpose": "precision",
+      "reason": "degree 499/500, 28/32-bit; endpoints, nearest stored x to 0.5 and each saved metric maximum",
+      "x": [
+        1.0,
+        0.9929572395303694,
+        0.49981860909867554,
+        -0.9928826045698136,
+        -1.0
+      ]
+    },
+    {
+      "id": "cosine_d0500_python_qsppack_28_sigma_delta",
+      "purpose": "precision",
+      "reason": "degree 499/500, 28/32-bit; endpoints, nearest stored x to 0.5 and each saved metric maximum",
+      "x": [
+        1.0,
+        0.49981860909867554,
+        0.15146784660371249,
+        -0.40405624326650047,
+        -1.0
+      ]
+    },
+    {
+      "id": "cosine_d0500_python_qsppack_32_nearest",
+      "purpose": "precision",
+      "reason": "degree 499/500, 28/32-bit; endpoints, nearest stored x to 0.5 and each saved metric maximum",
+      "x": [
+        1.0,
+        0.49981860909867554,
+        -0.9419403007087905,
+        -1.0
+      ]
+    },
+    {
+      "id": "cosine_d0500_python_qsppack_32_corrected",
+      "purpose": "precision",
+      "reason": "degree 499/500, 28/32-bit; endpoints, nearest stored x to 0.5 and each saved metric maximum",
+      "x": [
+        1.0,
+        0.9415176030118773,
+        0.49981860909867554,
+        -1.0
+      ]
+    },
+    {
+      "id": "cosine_d0500_python_qsppack_32_sigma_delta",
+      "purpose": "precision",
+      "reason": "degree 499/500, 28/32-bit; endpoints, nearest stored x to 0.5 and each saved metric maximum",
+      "x": [
+        1.0,
+        0.49981860909867554,
+        0.09848609918300354,
+        -0.21936944200672576,
+        -0.3054294083622529,
+        -1.0
+      ]
+    },
+    {
+      "id": "sine_d0499_pyqsp_28_nearest",
+      "purpose": "precision",
+      "reason": "degree 499/500, 28/32-bit; endpoints, nearest stored x to 0.5 and each saved metric maximum",
+      "x": [
+        1.0,
+        0.9995806718988205,
+        0.5001817324117122,
+        -0.03147368571858615,
+        -1.0
+      ]
+    },
+    {
+      "id": "sine_d0499_pyqsp_28_corrected",
+      "purpose": "precision",
+      "reason": "degree 499/500, 28/32-bit; endpoints, nearest stored x to 0.5 and each saved metric maximum",
+      "x": [
+        1.0,
+        0.5001817324117122,
+        0.01573879230486581,
+        -0.01636828884915038,
+        -1.0
+      ]
+    },
+    {
+      "id": "sine_d0499_pyqsp_28_sigma_delta",
+      "purpose": "precision",
+      "reason": "degree 499/500, 28/32-bit; endpoints, nearest stored x to 0.5 and each saved metric maximum",
+      "x": [
+        1.0,
+        0.5001817324117122,
+        0.4897880749062315,
+        -0.49033686977065005,
+        -1.0
+      ]
+    },
+    {
+      "id": "sine_d0499_pyqsp_32_nearest",
+      "purpose": "precision",
+      "reason": "degree 499/500, 28/32-bit; endpoints, nearest stored x to 0.5 and each saved metric maximum",
+      "x": [
+        1.0,
+        0.9918441447536964,
+        0.991763704341173,
+        0.5001817324117122,
+        -1.0
+      ]
+    },
+    {
+      "id": "sine_d0499_pyqsp_32_corrected",
+      "purpose": "precision",
+      "reason": "degree 499/500, 28/32-bit; endpoints, nearest stored x to 0.5 and each saved metric maximum",
+      "x": [
+        1.0,
+        0.9918441447536964,
+        0.5001817324117122,
+        -1.0
+      ]
+    },
+    {
+      "id": "sine_d0499_pyqsp_32_sigma_delta",
+      "purpose": "precision",
+      "reason": "degree 499/500, 28/32-bit; endpoints, nearest stored x to 0.5 and each saved metric maximum",
+      "x": [
+        1.0,
+        0.5001817324117122,
+        0.1424281408848425,
+        0.05977422768846139,
+        -1.0
+      ]
+    },
+    {
+      "id": "sine_d0499_python_qsppack_28_nearest",
+      "purpose": "precision",
+      "reason": "degree 499/500, 28/32-bit; endpoints, nearest stored x to 0.5 and each saved metric maximum",
+      "x": [
+        1.0,
+        0.9995806718988205,
+        0.5001817324117122,
+        -0.03147368571858615,
+        -1.0
+      ]
+    },
+    {
+      "id": "sine_d0499_python_qsppack_28_corrected",
+      "purpose": "precision",
+      "reason": "degree 499/500, 28/32-bit; endpoints, nearest stored x to 0.5 and each saved metric maximum",
+      "x": [
+        1.0,
+        0.5001817324117122,
+        0.016368288849150724,
+        -0.01573879230486569,
+        -1.0
+      ]
+    },
+    {
+      "id": "sine_d0499_python_qsppack_28_sigma_delta",
+      "purpose": "precision",
+      "reason": "degree 499/500, 28/32-bit; endpoints, nearest stored x to 0.5 and each saved metric maximum",
+      "x": [
+        1.0,
+        0.5001817324117122,
+        0.49033686977065016,
+        -0.4897880749062316,
+        -1.0
+      ]
+    },
+    {
+      "id": "sine_d0499_python_qsppack_32_nearest",
+      "purpose": "precision",
+      "reason": "degree 499/500, 28/32-bit; endpoints, nearest stored x to 0.5 and each saved metric maximum",
+      "x": [
+        1.0,
+        0.9918441447536964,
+        0.991763704341173,
+        0.5001817324117122,
+        -1.0
+      ]
+    },
+    {
+      "id": "sine_d0499_python_qsppack_32_corrected",
+      "purpose": "precision",
+      "reason": "degree 499/500, 28/32-bit; endpoints, nearest stored x to 0.5 and each saved metric maximum",
+      "x": [
+        1.0,
+        0.9918441447536964,
+        0.5001817324117122,
+        -1.0
+      ]
+    },
+    {
+      "id": "sine_d0499_python_qsppack_32_sigma_delta",
+      "purpose": "precision",
+      "reason": "degree 499/500, 28/32-bit; endpoints, nearest stored x to 0.5 and each saved metric maximum",
+      "x": [
+        1.0,
+        0.5001817324117122,
+        0.1424281408848425,
+        0.05977422768846139,
+        -1.0
+      ]
+    },
+    {
+      "id": "sign_d0499_pyqsp_28_nearest",
+      "purpose": "precision",
+      "reason": "degree 499/500, 28/32-bit; endpoints, nearest stored x to 0.5 and each saved metric maximum",
+      "x": [
+        -1.0,
+        -0.7339484599550803,
+        0.4469645409821454,
+        0.5001817324117122,
+        0.7348031027358551,
+        1.0
+      ]
+    },
+    {
+      "id": "sign_d0499_pyqsp_28_corrected",
+      "purpose": "precision",
+      "reason": "degree 499/500, 28/32-bit; endpoints, nearest stored x to 0.5 and each saved metric maximum",
+      "x": [
+        -1.0,
+        -0.44640126266453367,
+        0.4469645409821454,
+        0.5001817324117122,
+        1.0
+      ]
+    },
+    {
+      "id": "sign_d0499_pyqsp_28_sigma_delta",
+      "purpose": "precision",
+      "reason": "degree 499/500, 28/32-bit; endpoints, nearest stored x to 0.5 and each saved metric maximum",
+      "x": [
+        -1.0,
+        -0.14803425758954458,
+        0.010073072622602833,
+        0.4042428252294457,
+        0.5001817324117122,
+        1.0
+      ]
+    },
+    {
+      "id": "sign_d0499_pyqsp_32_nearest",
+      "purpose": "precision",
+      "reason": "degree 499/500, 28/32-bit; endpoints, nearest stored x to 0.5 and each saved metric maximum",
+      "x": [
+        -1.0,
+        -0.997194828411071,
+        -0.9970997905504511,
+        0.5001817324117122,
+        0.9971475070994674,
+        1.0
+      ]
+    },
+    {
+      "id": "sign_d0499_pyqsp_32_corrected",
+      "purpose": "precision",
+      "reason": "degree 499/500, 28/32-bit; endpoints, nearest stored x to 0.5 and each saved metric maximum",
+      "x": [
+        -1.0,
+        0.0037774571329457483,
+        0.5001817324117122,
+        0.9402178657297451,
+        1.0
+      ]
+    },
+    {
+      "id": "sign_d0499_pyqsp_32_sigma_delta",
+      "purpose": "precision",
+      "reason": "degree 499/500, 28/32-bit; endpoints, nearest stored x to 0.5 and each saved metric maximum",
+      "x": [
+        -1.0,
+        0.08049875001630208,
+        0.08112626854499255,
+        0.18898897077788868,
+        0.5001817324117122,
+        1.0
+      ]
+    },
+    {
+      "id": "sign_d0499_python_qsppack_28_nearest",
+      "purpose": "precision",
+      "reason": "degree 499/500, 28/32-bit; endpoints, nearest stored x to 0.5 and each saved metric maximum",
+      "x": [
+        -1.0,
+        -0.7348031027358549,
+        -0.7339484599550803,
+        -0.4469645409821453,
+        0.5001817324117122,
+        1.0
+      ]
+    },
+    {
+      "id": "sign_d0499_python_qsppack_28_corrected",
+      "purpose": "precision",
+      "reason": "degree 499/500, 28/32-bit; endpoints, nearest stored x to 0.5 and each saved metric maximum",
+      "x": [
+        -1.0,
+        -0.4469645409821453,
+        -0.44640126266453367,
+        0.5001817324117122,
+        1.0
+      ]
+    },
+    {
+      "id": "sign_d0499_python_qsppack_28_sigma_delta",
+      "purpose": "precision",
+      "reason": "degree 499/500, 28/32-bit; endpoints, nearest stored x to 0.5 and each saved metric maximum",
+      "x": [
+        -1.0,
+        -0.14803425758954458,
+        0.010073072622602833,
+        0.4042428252294457,
+        0.5001817324117122,
+        1.0
+      ]
+    },
+    {
+      "id": "sign_d0499_python_qsppack_32_nearest",
+      "purpose": "precision",
+      "reason": "degree 499/500, 28/32-bit; endpoints, nearest stored x to 0.5 and each saved metric maximum",
+      "x": [
+        -1.0,
+        -0.997194828411071,
+        -0.9970997905504511,
+        0.5001817324117122,
+        0.9971475070994674,
+        1.0
+      ]
+    },
+    {
+      "id": "sign_d0499_python_qsppack_32_corrected",
+      "purpose": "precision",
+      "reason": "degree 499/500, 28/32-bit; endpoints, nearest stored x to 0.5 and each saved metric maximum",
+      "x": [
+        -1.0,
+        0.0037774571329457483,
+        0.5001817324117122,
+        0.9402178657297451,
+        1.0
+      ]
+    },
+    {
+      "id": "sign_d0499_python_qsppack_32_sigma_delta",
+      "purpose": "precision",
+      "reason": "degree 499/500, 28/32-bit; endpoints, nearest stored x to 0.5 and each saved metric maximum",
+      "x": [
+        -1.0,
+        -0.18898897077788857,
+        -0.0811262685449922,
+        0.08049875001630208,
+        0.5001817324117122,
+        1.0
+      ]
+    }
+  ],
+  "input_code_sha256": {
+    "data/phases/stage2/cosine_d0010.json": "475d0d5eebd8ec15546d509a823fe229142060032f2f84caf3fe8ca9a2f799fb",
+    "data\\quantized\\stage3\\cosine_d0010_pyqsp_32_nearest.json": "8f1fb7e79220313589db108dead435e5e8848e4404f572155e459f1b6fc16077",
+    "data\\quantized\\stage3\\cosine_d0010_pyqsp_32_corrected.json": "8f33ac04b7822acf60ef83013bfac591f473eb98ff432f05602a8a4b3e8a26fa",
+    "data\\quantized\\stage3\\cosine_d0010_pyqsp_32_sigma_delta.json": "2b660e4aff83190bee6ffda95d04e6e74a7efd0daca64db7c80299a916cb86b9",
+    "data\\quantized\\stage3\\cosine_d0010_python_qsppack_32_nearest.json": "6a75954cf028a032bdee1c2579a2d59d6957ee3a9ff28e87548db5bf68a07763",
+    "data\\quantized\\stage3\\cosine_d0010_python_qsppack_32_corrected.json": "8e38244a05f2c8d9aefd40ba90b668bb3fa2d70d90dca4cc07f3a47edf4332d4",
+    "data\\quantized\\stage3\\cosine_d0010_python_qsppack_32_sigma_delta.json": "adec762dc1b0110968ffb9c3138d50a10b89b6a4b69591026a4a2e41490c98c5",
+    "data/phases/stage2/cosine_d0080.json": "efd2af95dbc35de338302589f1c618b52881694d72df3631f6b1eaf5535a1535",
+    "data\\quantized\\stage3\\cosine_d0080_pyqsp_32_nearest.json": "bf9331ea5b9f378d3a69b43d0773c8884eabf25fa3e7241f17aaa79416e5499b",
+    "data\\quantized\\stage3\\cosine_d0080_pyqsp_32_corrected.json": "681e5c073dc2c5cacf923774437049d419c3dfb1462aef45b1f304ecaba95d9a",
+    "data\\quantized\\stage3\\cosine_d0080_pyqsp_32_sigma_delta.json": "e50290bcf959a5a459bb16163666cd63497fd22845058a1de2d95f79d13996df",
+    "data\\quantized\\stage3\\cosine_d0080_python_qsppack_32_nearest.json": "b614168144fa6e8fbc36e95e4ea4616f6f4d3d0a1932725447288227d102e77a",
+    "data\\quantized\\stage3\\cosine_d0080_python_qsppack_32_corrected.json": "5b352f31865e84a6431e0b953b2fe63ead52992ba65c1bdd4a2a780cff4cc3c1",
+    "data\\quantized\\stage3\\cosine_d0080_python_qsppack_32_sigma_delta.json": "091a8948497c8815061b510ddef8767f3fd33a1320f6e9620e5a5d0e56940a17",
+    "data/phases/stage2/cosine_d0500.json": "d10a8dc0591730915fbf9168d9648d267f2d1cb7e5c644987f5e430b251f007c",
+    "data\\quantized\\stage3\\cosine_d0500_pyqsp_32_nearest.json": "443c9f7704ad2e39f873c99488d7080361cb51619de1ff52cfa57704212f8901",
+    "data\\quantized\\stage3\\cosine_d0500_pyqsp_32_corrected.json": "d73a8691940c2d3905b75a5d2f01b215eb364b40c13db2c523bb9cf2d595282a",
+    "data\\quantized\\stage3\\cosine_d0500_pyqsp_32_sigma_delta.json": "8b65e3af326e0c59a40ff9ee72abc1d28c89c09987f91572a39918c8c349c863",
+    "data\\quantized\\stage3\\cosine_d0500_python_qsppack_32_nearest.json": "82baf9b22bf45170659c64166fc51a30a474e5391b2213ad05be7540dd12ccef",
+    "data\\quantized\\stage3\\cosine_d0500_python_qsppack_32_corrected.json": "532bc96f296d289be894f32ad56fa6b8794dd7bd78345117a3cc1c6624323469",
+    "data\\quantized\\stage3\\cosine_d0500_python_qsppack_32_sigma_delta.json": "bc3d4939099576876cec3f320950db1ea28c929aab4eeeef83f51de1c09c216f",
+    "data/phases/stage2/sine_d0011.json": "01421c1408c3208fb337254b9cb983f21ca5d0876372e30677dc340271f630c3",
+    "data\\quantized\\stage3\\sine_d0011_pyqsp_32_nearest.json": "4ecd1c8201bc25adab09926d5c3631ae7014f6a3cae8158d4ff472d368ab16b2",
+    "data\\quantized\\stage3\\sine_d0011_pyqsp_32_corrected.json": "e862672023da5ab2b5434326c7b6136c0d9649c6aa18d7122c8aa8809ea39298",
+    "data\\quantized\\stage3\\sine_d0011_pyqsp_32_sigma_delta.json": "57a284e40da0526d44c707c7aeea5043cf4b16788f8bf2b22d377f7355d6e9b7",
+    "data\\quantized\\stage3\\sine_d0011_python_qsppack_32_nearest.json": "913ad2583054ed71a813ad9f5a2034bb2b77e765d51ea9ba1db649020e90cbbd",
+    "data\\quantized\\stage3\\sine_d0011_python_qsppack_32_corrected.json": "c73e724405c0625f3c913a38b1c8c9644a4b35b8989cc0568fac01fcb5ff0ed0",
+    "data\\quantized\\stage3\\sine_d0011_python_qsppack_32_sigma_delta.json": "bdef34125952d50143879262c2d04ed417ed65f79b5ebf76a653ca0a10adb259",
+    "data/phases/stage2/sine_d0081.json": "a4bb670757c2c813c8732e66adb915279dfdf4e8d0c744b5deaaaa891ab7d37a",
+    "data\\quantized\\stage3\\sine_d0081_pyqsp_32_nearest.json": "180eef29a4b1b960c36d5b68147099bf36d2f9363f609cdd8205cdb7e35b69e6",
+    "data\\quantized\\stage3\\sine_d0081_pyqsp_32_corrected.json": "e54d83f77971df891a00870a182d7e244a1f739ab4bd719316020a55f744372a",
+    "data\\quantized\\stage3\\sine_d0081_pyqsp_32_sigma_delta.json": "827e5374408221d48a0c8f8dea836a6c0f1e9d931a36b24dbb85d6e167f8addd",
+    "data\\quantized\\stage3\\sine_d0081_python_qsppack_32_nearest.json": "b0046fb4f7c2e49f67a0a5719cf87388aa0eb740e38ab7c18180ad77770c668e",
+    "data\\quantized\\stage3\\sine_d0081_python_qsppack_32_corrected.json": "4b02afe611290fb34e3cd98978853b341e81cea519d3eb9952e62751571bc1a9",
+    "data\\quantized\\stage3\\sine_d0081_python_qsppack_32_sigma_delta.json": "09f887dd0c1d4bb7522869583a30306282cc2da55ba46d6ad90e7d3ecbffc2dd",
+    "data/phases/stage2/sine_d0499.json": "37a25710913cbd13ce3774f221c89316fb7406251fc5c586c127b9c11e9353cf",
+    "data\\quantized\\stage3\\sine_d0499_pyqsp_32_nearest.json": "4ce40e953b83fd8dec954180541c2180e7a7f31dc6fce0bcbd6e75feac92f684",
+    "data\\quantized\\stage3\\sine_d0499_pyqsp_32_corrected.json": "9da7932152a6797cfefc282a506e2298fa0a69bf5527e40e20dcff225b503e25",
+    "data\\quantized\\stage3\\sine_d0499_pyqsp_32_sigma_delta.json": "3f36893cb9442bbc7cd7030d2ec6f36da175225f247d5d9e5a6c5e806f23e2a4",
+    "data\\quantized\\stage3\\sine_d0499_python_qsppack_32_nearest.json": "5d27b6bc6532cb4bf46679053cabf1511dbf58b1b6d1336fd691a7081a2d881f",
+    "data\\quantized\\stage3\\sine_d0499_python_qsppack_32_corrected.json": "e4977de40ae97e5d42e3040b97027d1d83ece6da7d6098062bdba43b0e93d92f",
+    "data\\quantized\\stage3\\sine_d0499_python_qsppack_32_sigma_delta.json": "ee52c1247a263c496c0bc118bb5672326ff6b9304c7a72213aee8a1e1711a683",
+    "data/phases/stage2/sign_d0011.json": "bd21d7d435e931890a06eeddebf3875a7726442d68b2bb308087413430caa3e4",
+    "data\\quantized\\stage3\\sign_d0011_pyqsp_32_nearest.json": "77b949f751244f689ad3774d18f6b2437fe9c39e2cd3a6797100efbccdad3e3a",
+    "data\\quantized\\stage3\\sign_d0011_pyqsp_32_corrected.json": "ecccc6b7bbf85fed4f1260eb5f8fb26e25ca8ceddb5aafaf9ff7b25116cdfaa2",
+    "data\\quantized\\stage3\\sign_d0011_pyqsp_32_sigma_delta.json": "833c40a759f23f8b469aac2d86f53980756761172c9f1bdd96118d4b8e2dfdfd",
+    "data\\quantized\\stage3\\sign_d0011_python_qsppack_32_nearest.json": "c7675e21a93c1a1b2c5fce9ae3eed45792f2358aefec91a90fb62d025bcfed81",
+    "data\\quantized\\stage3\\sign_d0011_python_qsppack_32_corrected.json": "51407d6c5a734f02a3d424f0011d8fc35da6be8ac9db5b092a43be9544d0de06",
+    "data\\quantized\\stage3\\sign_d0011_python_qsppack_32_sigma_delta.json": "929083b6764fd06bf296a23ab2f1478461b9d24e2c1399865ae448c228197570",
+    "data/phases/stage2/sign_d0081.json": "2071dc692f6b6bcca043ce06613e26e5b8538af03175f4a17fce02ccce843177",
+    "data\\quantized\\stage3\\sign_d0081_pyqsp_32_nearest.json": "8ee0b70c223cf720f25ba66da37772ac67dc3657ca043a40c38ced976cc8ec01",
+    "data\\quantized\\stage3\\sign_d0081_pyqsp_32_corrected.json": "68a011f702735e7505130497216fbb96f96fc4cf794184788a796106b72fcd5a",
+    "data\\quantized\\stage3\\sign_d0081_pyqsp_32_sigma_delta.json": "d5556dc1781edb979371634cf35fffbbb6989fc5204ce04030d09850d8da09f2",
+    "data\\quantized\\stage3\\sign_d0081_python_qsppack_32_nearest.json": "c3fe5c0fe968ec17435af1054311b77839295d9f31792fa04781fa336827a31c",
+    "data\\quantized\\stage3\\sign_d0081_python_qsppack_32_corrected.json": "dcc190f9c62df2414827ff73de86f46ecde326d5417ffaabc93a1a80bfdaf525",
+    "data\\quantized\\stage3\\sign_d0081_python_qsppack_32_sigma_delta.json": "116bb304d23e630a5886a315665320ae599619d5c79b656ef2185eb701117c20",
+    "data/phases/stage2/sign_d0499.json": "25a2835c67271a6ebfd5c39576d445dcda19f8bafdf97a47eb8c11ccd6e6c9bb",
+    "data\\quantized\\stage3\\sign_d0499_pyqsp_32_nearest.json": "3030de31254f40cb51da7e39adc764dcb38841ebca030e80a5284ab89e5a1b6d",
+    "data\\quantized\\stage3\\sign_d0499_pyqsp_32_corrected.json": "16bbbdc008d70d262d0ab4ec46bf5baa7e1a85f885e68a0250f8d5ba09f0a4ee",
+    "data\\quantized\\stage3\\sign_d0499_pyqsp_32_sigma_delta.json": "e207636d6aa8dffb57d0b1df22669a030be8fed7b74fb801ad11e7108ea9eb0e",
+    "data\\quantized\\stage3\\sign_d0499_python_qsppack_32_nearest.json": "427de77b4c58acf38c34e3e3913c92b1de42698c1864fd4d6ec68e45a4c39ebf",
+    "data\\quantized\\stage3\\sign_d0499_python_qsppack_32_corrected.json": "a26c3cf1ed6c1470e52c1214928a21eb78e6a23e711da0c3f3392185b5700c85",
+    "data\\quantized\\stage3\\sign_d0499_python_qsppack_32_sigma_delta.json": "596442b9a3abac9743444dfbccb31e67ae9c94b100e86daddbc17e326dff5ddc",
+    "data\\quantized\\stage3\\cosine_d0500_pyqsp_28_nearest.json": "6cfef4ff3e2d8c400b2e4b602976b8e6e28523271b041535756250963eeba252",
+    "data\\quantized\\stage3\\cosine_d0500_pyqsp_28_corrected.json": "b9b0923102b442cf859279f7dd4325f89b762d84e9ded5edb17cfd1f43d2f5b7",
+    "data\\quantized\\stage3\\cosine_d0500_pyqsp_28_sigma_delta.json": "4c78d7aba00b0c185bb31dd110bdf43fc1b66aff8e7a82abfdacd702b17fd7f2",
+    "data\\quantized\\stage3\\cosine_d0500_python_qsppack_28_nearest.json": "9f9e2e460beb381a459cb60d578992ab0bdd375b000268b3f13e8e0adbea018d",
+    "data\\quantized\\stage3\\cosine_d0500_python_qsppack_28_corrected.json": "4a1c19f49ded94864617bfbf0447e9af2f83c1246dd59825eeb470a74062ed20",
+    "data\\quantized\\stage3\\cosine_d0500_python_qsppack_28_sigma_delta.json": "c768e6d42e5c631779ac05467b93043000ef269db766f6230b0304e9ea6f737c",
+    "data\\quantized\\stage3\\sine_d0499_pyqsp_28_nearest.json": "0e0bb90478a60a28946a6b4dbcdbfb62d05744d7517854691f60cdc68f192cdd",
+    "data\\quantized\\stage3\\sine_d0499_pyqsp_28_corrected.json": "3a8b67489bca0e3441044074622f620f0b016a6c6a5633e912f395b7ae7f3aa8",
+    "data\\quantized\\stage3\\sine_d0499_pyqsp_28_sigma_delta.json": "990326d6ba27d7cbd0d7d6ac266b5b2240ecfd9c22adbe87c6943b62dbc6ffcc",
+    "data\\quantized\\stage3\\sine_d0499_python_qsppack_28_nearest.json": "100cb0ce23d1b5d0b91a8e4f76ad4737b72befb101b4568e5913e7fb0720eb50",
+    "data\\quantized\\stage3\\sine_d0499_python_qsppack_28_corrected.json": "4737a7a25e6851b114aa15aa52c909256756f93faf486f6339d794f1932d1bfe",
+    "data\\quantized\\stage3\\sine_d0499_python_qsppack_28_sigma_delta.json": "7dd6ba578fe66483f1de08f00bdb1966b366f8014db45835f52ecdc90ff39cd8",
+    "data\\quantized\\stage3\\sign_d0499_pyqsp_28_nearest.json": "30125ba566a69b7cd94099c18839b1eaa09c0745008da8f3fea12f5f50d3eeaa",
+    "data\\quantized\\stage3\\sign_d0499_pyqsp_28_corrected.json": "c9d9ada742ef94c60d997dba667391602d4db289fcdc1c76947a67951a99f33d",
+    "data\\quantized\\stage3\\sign_d0499_pyqsp_28_sigma_delta.json": "72fc006a083e3e95bd4cc6d3906ba813af0c0e37e9068ceac66ed2220e9d4337",
+    "data\\quantized\\stage3\\sign_d0499_python_qsppack_28_nearest.json": "f103f821818e60988f3937ada6ac5dffa7fdb941bde9b77bef7a5771c14c4181",
+    "data\\quantized\\stage3\\sign_d0499_python_qsppack_28_corrected.json": "c384e14c06a599c17bf07dafce97147142b3ca3a4f283583451eddff4f2c4d84",
+    "data\\quantized\\stage3\\sign_d0499_python_qsppack_28_sigma_delta.json": "888e12e2505e6ad1a3e74328d8fda5b52e102cc4a490efcf55672f8b802c451f",
+    "experiments\\stage4\\sensitivity_precision.py": "54b9331b2c21c262ebcffdee2aa5847a9f5516da0ad34900836eea35cb875480"
+  },
+  "finite_difference_checks": [
+    {
+      "id": "cosine_d0010_pyqsp_32_nearest",
+      "state": "original",
+      "j": 0,
+      "max_absolute_error": 2.4748296662615104e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0010_pyqsp_32_nearest",
+      "state": "original",
+      "j": 5,
+      "max_absolute_error": 2.2309965504464366e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0010_pyqsp_32_nearest",
+      "state": "original",
+      "j": 10,
+      "max_absolute_error": 1.9970882945916284e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0010_pyqsp_32_nearest",
+      "state": "rounded",
+      "j": 0,
+      "max_absolute_error": 5.047734142340906e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0010_pyqsp_32_nearest",
+      "state": "rounded",
+      "j": 5,
+      "max_absolute_error": 5.514956711770831e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0010_pyqsp_32_nearest",
+      "state": "rounded",
+      "j": 10,
+      "max_absolute_error": 5.570797401735174e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0010_pyqsp_32_corrected",
+      "state": "original",
+      "j": 0,
+      "max_absolute_error": 2.4748296662615104e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0010_pyqsp_32_corrected",
+      "state": "original",
+      "j": 5,
+      "max_absolute_error": 2.2309965504464366e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0010_pyqsp_32_corrected",
+      "state": "original",
+      "j": 10,
+      "max_absolute_error": 1.9970882945916284e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0010_pyqsp_32_corrected",
+      "state": "rounded",
+      "j": 0,
+      "max_absolute_error": 5.6390576628397035e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0010_pyqsp_32_corrected",
+      "state": "rounded",
+      "j": 5,
+      "max_absolute_error": 5.925207231502249e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0010_pyqsp_32_corrected",
+      "state": "rounded",
+      "j": 10,
+      "max_absolute_error": 5.650740047712315e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0010_pyqsp_32_sigma_delta",
+      "state": "original",
+      "j": 0,
+      "max_absolute_error": 2.4748296662615104e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0010_pyqsp_32_sigma_delta",
+      "state": "original",
+      "j": 5,
+      "max_absolute_error": 2.2309965504464366e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0010_pyqsp_32_sigma_delta",
+      "state": "original",
+      "j": 10,
+      "max_absolute_error": 1.9970882945916284e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0010_pyqsp_32_sigma_delta",
+      "state": "rounded",
+      "j": 0,
+      "max_absolute_error": 5.920895124351621e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0010_pyqsp_32_sigma_delta",
+      "state": "rounded",
+      "j": 5,
+      "max_absolute_error": 5.920917587012902e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0010_pyqsp_32_sigma_delta",
+      "state": "rounded",
+      "j": 10,
+      "max_absolute_error": 5.570794778109787e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0010_python_qsppack_32_nearest",
+      "state": "original",
+      "j": 0,
+      "max_absolute_error": 3.199986667615158e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0010_python_qsppack_32_nearest",
+      "state": "original",
+      "j": 5,
+      "max_absolute_error": 1.937502344554163e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0010_python_qsppack_32_nearest",
+      "state": "original",
+      "j": 10,
+      "max_absolute_error": 1.997093145415567e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0010_python_qsppack_32_nearest",
+      "state": "rounded",
+      "j": 0,
+      "max_absolute_error": 2.6938498521764675e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0010_python_qsppack_32_nearest",
+      "state": "rounded",
+      "j": 5,
+      "max_absolute_error": 2.181631662140361e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0010_python_qsppack_32_nearest",
+      "state": "rounded",
+      "j": 10,
+      "max_absolute_error": 2.5696750808471658e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0010_python_qsppack_32_corrected",
+      "state": "original",
+      "j": 0,
+      "max_absolute_error": 3.199986667615158e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0010_python_qsppack_32_corrected",
+      "state": "original",
+      "j": 5,
+      "max_absolute_error": 1.937502344554163e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0010_python_qsppack_32_corrected",
+      "state": "original",
+      "j": 10,
+      "max_absolute_error": 1.997093145415567e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0010_python_qsppack_32_corrected",
+      "state": "rounded",
+      "j": 0,
+      "max_absolute_error": 2.1613429594949202e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0010_python_qsppack_32_corrected",
+      "state": "rounded",
+      "j": 5,
+      "max_absolute_error": 2.6892470289046495e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0010_python_qsppack_32_corrected",
+      "state": "rounded",
+      "j": 10,
+      "max_absolute_error": 2.2446501239934464e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0010_python_qsppack_32_sigma_delta",
+      "state": "original",
+      "j": 0,
+      "max_absolute_error": 3.199986667615158e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0010_python_qsppack_32_sigma_delta",
+      "state": "original",
+      "j": 5,
+      "max_absolute_error": 1.937502344554163e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0010_python_qsppack_32_sigma_delta",
+      "state": "original",
+      "j": 10,
+      "max_absolute_error": 1.997093145415567e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0010_python_qsppack_32_sigma_delta",
+      "state": "rounded",
+      "j": 0,
+      "max_absolute_error": 2.627117000534382e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0010_python_qsppack_32_sigma_delta",
+      "state": "rounded",
+      "j": 5,
+      "max_absolute_error": 2.329211893121151e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0010_python_qsppack_32_sigma_delta",
+      "state": "rounded",
+      "j": 10,
+      "max_absolute_error": 2.4675547571404012e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0080_pyqsp_32_nearest",
+      "state": "original",
+      "j": 0,
+      "max_absolute_error": 3.437286187398633e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0080_pyqsp_32_nearest",
+      "state": "original",
+      "j": 40,
+      "max_absolute_error": 2.5304270224142558e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0080_pyqsp_32_nearest",
+      "state": "original",
+      "j": 80,
+      "max_absolute_error": 1.738271552312659e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0080_pyqsp_32_nearest",
+      "state": "rounded",
+      "j": 0,
+      "max_absolute_error": 5.079546673878483e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0080_pyqsp_32_nearest",
+      "state": "rounded",
+      "j": 40,
+      "max_absolute_error": 3.501308083345051e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0080_pyqsp_32_nearest",
+      "state": "rounded",
+      "j": 80,
+      "max_absolute_error": 1.9814883156150117e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0080_pyqsp_32_corrected",
+      "state": "original",
+      "j": 0,
+      "max_absolute_error": 3.437286187398633e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0080_pyqsp_32_corrected",
+      "state": "original",
+      "j": 40,
+      "max_absolute_error": 2.5304270224142558e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0080_pyqsp_32_corrected",
+      "state": "original",
+      "j": 80,
+      "max_absolute_error": 1.738271552312659e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0080_pyqsp_32_corrected",
+      "state": "rounded",
+      "j": 0,
+      "max_absolute_error": 5.079546673878483e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0080_pyqsp_32_corrected",
+      "state": "rounded",
+      "j": 40,
+      "max_absolute_error": 3.501308083345051e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0080_pyqsp_32_corrected",
+      "state": "rounded",
+      "j": 80,
+      "max_absolute_error": 1.9814883156150117e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0080_pyqsp_32_sigma_delta",
+      "state": "original",
+      "j": 0,
+      "max_absolute_error": 3.437286187398633e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0080_pyqsp_32_sigma_delta",
+      "state": "original",
+      "j": 40,
+      "max_absolute_error": 2.5304270224142558e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0080_pyqsp_32_sigma_delta",
+      "state": "original",
+      "j": 80,
+      "max_absolute_error": 1.738271552312659e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0080_pyqsp_32_sigma_delta",
+      "state": "rounded",
+      "j": 0,
+      "max_absolute_error": 2.316900244002859e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0080_pyqsp_32_sigma_delta",
+      "state": "rounded",
+      "j": 40,
+      "max_absolute_error": 2.5692505722590318e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0080_pyqsp_32_sigma_delta",
+      "state": "rounded",
+      "j": 80,
+      "max_absolute_error": 1.9577300934269806e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0080_python_qsppack_32_nearest",
+      "state": "original",
+      "j": 0,
+      "max_absolute_error": 3.94981094191107e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0080_python_qsppack_32_nearest",
+      "state": "original",
+      "j": 40,
+      "max_absolute_error": 4.687023589135744e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0080_python_qsppack_32_nearest",
+      "state": "original",
+      "j": 80,
+      "max_absolute_error": 2.2604419353271278e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0080_python_qsppack_32_nearest",
+      "state": "rounded",
+      "j": 0,
+      "max_absolute_error": 5.8763209791489e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0080_python_qsppack_32_nearest",
+      "state": "rounded",
+      "j": 40,
+      "max_absolute_error": 8.174753331277637e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0080_python_qsppack_32_nearest",
+      "state": "rounded",
+      "j": 80,
+      "max_absolute_error": 2.5879006893048336e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0080_python_qsppack_32_corrected",
+      "state": "original",
+      "j": 0,
+      "max_absolute_error": 3.94981094191107e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0080_python_qsppack_32_corrected",
+      "state": "original",
+      "j": 40,
+      "max_absolute_error": 4.687023589135744e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0080_python_qsppack_32_corrected",
+      "state": "original",
+      "j": 80,
+      "max_absolute_error": 2.2604419353271278e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0080_python_qsppack_32_corrected",
+      "state": "rounded",
+      "j": 0,
+      "max_absolute_error": 5.8763209791489e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0080_python_qsppack_32_corrected",
+      "state": "rounded",
+      "j": 40,
+      "max_absolute_error": 8.174753331277637e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0080_python_qsppack_32_corrected",
+      "state": "rounded",
+      "j": 80,
+      "max_absolute_error": 2.5879006893048336e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0080_python_qsppack_32_sigma_delta",
+      "state": "original",
+      "j": 0,
+      "max_absolute_error": 3.94981094191107e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0080_python_qsppack_32_sigma_delta",
+      "state": "original",
+      "j": 40,
+      "max_absolute_error": 4.687023589135744e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0080_python_qsppack_32_sigma_delta",
+      "state": "original",
+      "j": 80,
+      "max_absolute_error": 2.2604419353271278e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0080_python_qsppack_32_sigma_delta",
+      "state": "rounded",
+      "j": 0,
+      "max_absolute_error": 2.1098234808830672e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0080_python_qsppack_32_sigma_delta",
+      "state": "rounded",
+      "j": 40,
+      "max_absolute_error": 5.206202172078903e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0080_python_qsppack_32_sigma_delta",
+      "state": "rounded",
+      "j": 80,
+      "max_absolute_error": 2.6941451801683704e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0500_pyqsp_32_nearest",
+      "state": "original",
+      "j": 0,
+      "max_absolute_error": 5.0430940450160815e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0500_pyqsp_32_nearest",
+      "state": "original",
+      "j": 250,
+      "max_absolute_error": 5.5499720612992554e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0500_pyqsp_32_nearest",
+      "state": "original",
+      "j": 500,
+      "max_absolute_error": 1.6317586423899966e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0500_pyqsp_32_nearest",
+      "state": "rounded",
+      "j": 0,
+      "max_absolute_error": 7.472428969890039e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0500_pyqsp_32_nearest",
+      "state": "rounded",
+      "j": 250,
+      "max_absolute_error": 9.682322396583632e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0500_pyqsp_32_nearest",
+      "state": "rounded",
+      "j": 500,
+      "max_absolute_error": 1.6883282574684117e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0500_pyqsp_32_corrected",
+      "state": "original",
+      "j": 0,
+      "max_absolute_error": 5.0430940450160815e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0500_pyqsp_32_corrected",
+      "state": "original",
+      "j": 250,
+      "max_absolute_error": 5.5499720612992554e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0500_pyqsp_32_corrected",
+      "state": "original",
+      "j": 500,
+      "max_absolute_error": 1.6317586423899966e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0500_pyqsp_32_corrected",
+      "state": "rounded",
+      "j": 0,
+      "max_absolute_error": 7.001289449920766e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0500_pyqsp_32_corrected",
+      "state": "rounded",
+      "j": 250,
+      "max_absolute_error": 9.343830695183362e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0500_pyqsp_32_corrected",
+      "state": "rounded",
+      "j": 500,
+      "max_absolute_error": 1.3305901904355511e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0500_pyqsp_32_sigma_delta",
+      "state": "original",
+      "j": 0,
+      "max_absolute_error": 5.0430940450160815e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0500_pyqsp_32_sigma_delta",
+      "state": "original",
+      "j": 250,
+      "max_absolute_error": 5.5499720612992554e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0500_pyqsp_32_sigma_delta",
+      "state": "original",
+      "j": 500,
+      "max_absolute_error": 1.6317586423899966e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0500_pyqsp_32_sigma_delta",
+      "state": "rounded",
+      "j": 0,
+      "max_absolute_error": 5.168011801082674e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0500_pyqsp_32_sigma_delta",
+      "state": "rounded",
+      "j": 250,
+      "max_absolute_error": 7.990488005079448e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0500_pyqsp_32_sigma_delta",
+      "state": "rounded",
+      "j": 500,
+      "max_absolute_error": 1.8726206306508587e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0500_python_qsppack_32_nearest",
+      "state": "original",
+      "j": 0,
+      "max_absolute_error": 9.212080676940948e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0500_python_qsppack_32_nearest",
+      "state": "original",
+      "j": 250,
+      "max_absolute_error": 9.13862066033128e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0500_python_qsppack_32_nearest",
+      "state": "original",
+      "j": 500,
+      "max_absolute_error": 2.2457160084897502e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0500_python_qsppack_32_nearest",
+      "state": "rounded",
+      "j": 0,
+      "max_absolute_error": 6.203364931693683e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0500_python_qsppack_32_nearest",
+      "state": "rounded",
+      "j": 250,
+      "max_absolute_error": 5.012797463055759e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0500_python_qsppack_32_nearest",
+      "state": "rounded",
+      "j": 500,
+      "max_absolute_error": 2.5164386547455467e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0500_python_qsppack_32_corrected",
+      "state": "original",
+      "j": 0,
+      "max_absolute_error": 9.212080676940948e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0500_python_qsppack_32_corrected",
+      "state": "original",
+      "j": 250,
+      "max_absolute_error": 9.13862066033128e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0500_python_qsppack_32_corrected",
+      "state": "original",
+      "j": 500,
+      "max_absolute_error": 2.2457160084897502e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0500_python_qsppack_32_corrected",
+      "state": "rounded",
+      "j": 0,
+      "max_absolute_error": 6.029928888618689e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0500_python_qsppack_32_corrected",
+      "state": "rounded",
+      "j": 250,
+      "max_absolute_error": 5.0822667793878825e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0500_python_qsppack_32_corrected",
+      "state": "rounded",
+      "j": 500,
+      "max_absolute_error": 2.5663745033332492e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0500_python_qsppack_32_sigma_delta",
+      "state": "original",
+      "j": 0,
+      "max_absolute_error": 9.212080676940948e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0500_python_qsppack_32_sigma_delta",
+      "state": "original",
+      "j": 250,
+      "max_absolute_error": 9.13862066033128e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0500_python_qsppack_32_sigma_delta",
+      "state": "original",
+      "j": 500,
+      "max_absolute_error": 2.2457160084897502e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0500_python_qsppack_32_sigma_delta",
+      "state": "rounded",
+      "j": 0,
+      "max_absolute_error": 6.462296312423648e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0500_python_qsppack_32_sigma_delta",
+      "state": "rounded",
+      "j": 250,
+      "max_absolute_error": 4.7653154070943194e-11,
+      "passed": true
+    },
+    {
+      "id": "cosine_d0500_python_qsppack_32_sigma_delta",
+      "state": "rounded",
+      "j": 500,
+      "max_absolute_error": 2.382620466633141e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0011_pyqsp_32_nearest",
+      "state": "original",
+      "j": 0,
+      "max_absolute_error": 2.642356018842029e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0011_pyqsp_32_nearest",
+      "state": "original",
+      "j": 6,
+      "max_absolute_error": 1.3945638641524165e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0011_pyqsp_32_nearest",
+      "state": "original",
+      "j": 11,
+      "max_absolute_error": 1.6706148878699275e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0011_pyqsp_32_nearest",
+      "state": "rounded",
+      "j": 0,
+      "max_absolute_error": 5.76804889405732e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0011_pyqsp_32_nearest",
+      "state": "rounded",
+      "j": 6,
+      "max_absolute_error": 1.591091418311602e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0011_pyqsp_32_nearest",
+      "state": "rounded",
+      "j": 11,
+      "max_absolute_error": 5.4900112945201733e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0011_pyqsp_32_corrected",
+      "state": "original",
+      "j": 0,
+      "max_absolute_error": 2.642356018842029e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0011_pyqsp_32_corrected",
+      "state": "original",
+      "j": 6,
+      "max_absolute_error": 1.3945638641524165e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0011_pyqsp_32_corrected",
+      "state": "original",
+      "j": 11,
+      "max_absolute_error": 1.6706148878699275e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0011_pyqsp_32_corrected",
+      "state": "rounded",
+      "j": 0,
+      "max_absolute_error": 5.660570538798171e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0011_pyqsp_32_corrected",
+      "state": "rounded",
+      "j": 6,
+      "max_absolute_error": 1.7544389106602067e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0011_pyqsp_32_corrected",
+      "state": "rounded",
+      "j": 11,
+      "max_absolute_error": 5.4515466921757416e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0011_pyqsp_32_sigma_delta",
+      "state": "original",
+      "j": 0,
+      "max_absolute_error": 2.642356018842029e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0011_pyqsp_32_sigma_delta",
+      "state": "original",
+      "j": 6,
+      "max_absolute_error": 1.3945638641524165e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0011_pyqsp_32_sigma_delta",
+      "state": "original",
+      "j": 11,
+      "max_absolute_error": 1.6706148878699275e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0011_pyqsp_32_sigma_delta",
+      "state": "rounded",
+      "j": 0,
+      "max_absolute_error": 5.664903774686655e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0011_pyqsp_32_sigma_delta",
+      "state": "rounded",
+      "j": 6,
+      "max_absolute_error": 1.7465471235397526e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0011_pyqsp_32_sigma_delta",
+      "state": "rounded",
+      "j": 11,
+      "max_absolute_error": 5.461520802411328e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0011_python_qsppack_32_nearest",
+      "state": "original",
+      "j": 0,
+      "max_absolute_error": 2.5314666792243586e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0011_python_qsppack_32_nearest",
+      "state": "original",
+      "j": 6,
+      "max_absolute_error": 1.3988884856300642e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0011_python_qsppack_32_nearest",
+      "state": "original",
+      "j": 11,
+      "max_absolute_error": 2.7715847073607483e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0011_python_qsppack_32_nearest",
+      "state": "rounded",
+      "j": 0,
+      "max_absolute_error": 1.550641115610585e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0011_python_qsppack_32_nearest",
+      "state": "rounded",
+      "j": 6,
+      "max_absolute_error": 5.361621606147455e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0011_python_qsppack_32_nearest",
+      "state": "rounded",
+      "j": 11,
+      "max_absolute_error": 2.024328299510777e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0011_python_qsppack_32_corrected",
+      "state": "original",
+      "j": 0,
+      "max_absolute_error": 2.5314666792243586e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0011_python_qsppack_32_corrected",
+      "state": "original",
+      "j": 6,
+      "max_absolute_error": 1.3988884856300642e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0011_python_qsppack_32_corrected",
+      "state": "original",
+      "j": 11,
+      "max_absolute_error": 2.7715847073607483e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0011_python_qsppack_32_corrected",
+      "state": "rounded",
+      "j": 0,
+      "max_absolute_error": 1.845061056302343e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0011_python_qsppack_32_corrected",
+      "state": "rounded",
+      "j": 6,
+      "max_absolute_error": 5.4472179162605366e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0011_python_qsppack_32_corrected",
+      "state": "rounded",
+      "j": 11,
+      "max_absolute_error": 3.162948249608905e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0011_python_qsppack_32_sigma_delta",
+      "state": "original",
+      "j": 0,
+      "max_absolute_error": 2.5314666792243586e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0011_python_qsppack_32_sigma_delta",
+      "state": "original",
+      "j": 6,
+      "max_absolute_error": 1.3988884856300642e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0011_python_qsppack_32_sigma_delta",
+      "state": "original",
+      "j": 11,
+      "max_absolute_error": 2.7715847073607483e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0011_python_qsppack_32_sigma_delta",
+      "state": "rounded",
+      "j": 0,
+      "max_absolute_error": 1.792486008637023e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0011_python_qsppack_32_sigma_delta",
+      "state": "rounded",
+      "j": 6,
+      "max_absolute_error": 4.407087671087196e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0011_python_qsppack_32_sigma_delta",
+      "state": "rounded",
+      "j": 11,
+      "max_absolute_error": 1.61141904637619e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0081_pyqsp_32_nearest",
+      "state": "original",
+      "j": 0,
+      "max_absolute_error": 2.07616044635452e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0081_pyqsp_32_nearest",
+      "state": "original",
+      "j": 41,
+      "max_absolute_error": 7.088444410358476e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0081_pyqsp_32_nearest",
+      "state": "original",
+      "j": 81,
+      "max_absolute_error": 1.7561578657915802e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0081_pyqsp_32_nearest",
+      "state": "rounded",
+      "j": 0,
+      "max_absolute_error": 3.563187811846963e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0081_pyqsp_32_nearest",
+      "state": "rounded",
+      "j": 41,
+      "max_absolute_error": 3.2702815843709695e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0081_pyqsp_32_nearest",
+      "state": "rounded",
+      "j": 81,
+      "max_absolute_error": 1.7886076715959696e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0081_pyqsp_32_corrected",
+      "state": "original",
+      "j": 0,
+      "max_absolute_error": 2.07616044635452e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0081_pyqsp_32_corrected",
+      "state": "original",
+      "j": 41,
+      "max_absolute_error": 7.088444410358476e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0081_pyqsp_32_corrected",
+      "state": "original",
+      "j": 81,
+      "max_absolute_error": 1.7561578657915802e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0081_pyqsp_32_corrected",
+      "state": "rounded",
+      "j": 0,
+      "max_absolute_error": 3.563187811846963e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0081_pyqsp_32_corrected",
+      "state": "rounded",
+      "j": 41,
+      "max_absolute_error": 3.2702815843709695e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0081_pyqsp_32_corrected",
+      "state": "rounded",
+      "j": 81,
+      "max_absolute_error": 1.7886076715959696e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0081_pyqsp_32_sigma_delta",
+      "state": "original",
+      "j": 0,
+      "max_absolute_error": 2.07616044635452e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0081_pyqsp_32_sigma_delta",
+      "state": "original",
+      "j": 41,
+      "max_absolute_error": 7.088444410358476e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0081_pyqsp_32_sigma_delta",
+      "state": "original",
+      "j": 81,
+      "max_absolute_error": 1.7561578657915802e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0081_pyqsp_32_sigma_delta",
+      "state": "rounded",
+      "j": 0,
+      "max_absolute_error": 4.457854996925542e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0081_pyqsp_32_sigma_delta",
+      "state": "rounded",
+      "j": 41,
+      "max_absolute_error": 2.4774312438700036e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0081_pyqsp_32_sigma_delta",
+      "state": "rounded",
+      "j": 81,
+      "max_absolute_error": 1.7887001399094043e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0081_python_qsppack_32_nearest",
+      "state": "original",
+      "j": 0,
+      "max_absolute_error": 8.644429947364533e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0081_python_qsppack_32_nearest",
+      "state": "original",
+      "j": 41,
+      "max_absolute_error": 2.686329596204513e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0081_python_qsppack_32_nearest",
+      "state": "original",
+      "j": 81,
+      "max_absolute_error": 2.4035580791489077e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0081_python_qsppack_32_nearest",
+      "state": "rounded",
+      "j": 0,
+      "max_absolute_error": 5.2702815052945e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0081_python_qsppack_32_nearest",
+      "state": "rounded",
+      "j": 41,
+      "max_absolute_error": 5.180956408786243e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0081_python_qsppack_32_nearest",
+      "state": "rounded",
+      "j": 81,
+      "max_absolute_error": 2.3970222294467817e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0081_python_qsppack_32_corrected",
+      "state": "original",
+      "j": 0,
+      "max_absolute_error": 8.644429947364533e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0081_python_qsppack_32_corrected",
+      "state": "original",
+      "j": 41,
+      "max_absolute_error": 2.686329596204513e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0081_python_qsppack_32_corrected",
+      "state": "original",
+      "j": 81,
+      "max_absolute_error": 2.4035580791489077e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0081_python_qsppack_32_corrected",
+      "state": "rounded",
+      "j": 0,
+      "max_absolute_error": 5.2702815052945e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0081_python_qsppack_32_corrected",
+      "state": "rounded",
+      "j": 41,
+      "max_absolute_error": 5.180956408786243e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0081_python_qsppack_32_corrected",
+      "state": "rounded",
+      "j": 81,
+      "max_absolute_error": 2.3970222294467817e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0081_python_qsppack_32_sigma_delta",
+      "state": "original",
+      "j": 0,
+      "max_absolute_error": 8.644429947364533e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0081_python_qsppack_32_sigma_delta",
+      "state": "original",
+      "j": 41,
+      "max_absolute_error": 2.686329596204513e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0081_python_qsppack_32_sigma_delta",
+      "state": "original",
+      "j": 81,
+      "max_absolute_error": 2.4035580791489077e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0081_python_qsppack_32_sigma_delta",
+      "state": "rounded",
+      "j": 0,
+      "max_absolute_error": 5.2524135077962864e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0081_python_qsppack_32_sigma_delta",
+      "state": "rounded",
+      "j": 41,
+      "max_absolute_error": 5.3677678767912294e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0081_python_qsppack_32_sigma_delta",
+      "state": "rounded",
+      "j": 81,
+      "max_absolute_error": 2.5012529788402365e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0499_pyqsp_32_nearest",
+      "state": "original",
+      "j": 0,
+      "max_absolute_error": 3.73597042213377e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0499_pyqsp_32_nearest",
+      "state": "original",
+      "j": 250,
+      "max_absolute_error": 3.828745453010255e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0499_pyqsp_32_nearest",
+      "state": "original",
+      "j": 499,
+      "max_absolute_error": 1.6842327949838504e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0499_pyqsp_32_nearest",
+      "state": "rounded",
+      "j": 0,
+      "max_absolute_error": 6.46385163456962e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0499_pyqsp_32_nearest",
+      "state": "rounded",
+      "j": 250,
+      "max_absolute_error": 6.920599358110302e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0499_pyqsp_32_nearest",
+      "state": "rounded",
+      "j": 499,
+      "max_absolute_error": 5.627078967806122e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0499_pyqsp_32_corrected",
+      "state": "original",
+      "j": 0,
+      "max_absolute_error": 3.73597042213377e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0499_pyqsp_32_corrected",
+      "state": "original",
+      "j": 250,
+      "max_absolute_error": 3.828745453010255e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0499_pyqsp_32_corrected",
+      "state": "original",
+      "j": 499,
+      "max_absolute_error": 1.6842327949838504e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0499_pyqsp_32_corrected",
+      "state": "rounded",
+      "j": 0,
+      "max_absolute_error": 6.980007236863984e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0499_pyqsp_32_corrected",
+      "state": "rounded",
+      "j": 250,
+      "max_absolute_error": 7.013826156408831e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0499_pyqsp_32_corrected",
+      "state": "rounded",
+      "j": 499,
+      "max_absolute_error": 5.1869808535655394e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0499_pyqsp_32_sigma_delta",
+      "state": "original",
+      "j": 0,
+      "max_absolute_error": 3.73597042213377e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0499_pyqsp_32_sigma_delta",
+      "state": "original",
+      "j": 250,
+      "max_absolute_error": 3.828745453010255e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0499_pyqsp_32_sigma_delta",
+      "state": "original",
+      "j": 499,
+      "max_absolute_error": 1.6842327949838504e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0499_pyqsp_32_sigma_delta",
+      "state": "rounded",
+      "j": 0,
+      "max_absolute_error": 1.5023666301225022e-10,
+      "passed": true
+    },
+    {
+      "id": "sine_d0499_pyqsp_32_sigma_delta",
+      "state": "rounded",
+      "j": 250,
+      "max_absolute_error": 2.5622281473504216e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0499_pyqsp_32_sigma_delta",
+      "state": "rounded",
+      "j": 499,
+      "max_absolute_error": 5.2910233328139686e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0499_python_qsppack_32_nearest",
+      "state": "original",
+      "j": 0,
+      "max_absolute_error": 1.0331556782945544e-10,
+      "passed": true
+    },
+    {
+      "id": "sine_d0499_python_qsppack_32_nearest",
+      "state": "original",
+      "j": 250,
+      "max_absolute_error": 7.268198598737897e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0499_python_qsppack_32_nearest",
+      "state": "original",
+      "j": 499,
+      "max_absolute_error": 2.1032661407898217e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0499_python_qsppack_32_nearest",
+      "state": "rounded",
+      "j": 0,
+      "max_absolute_error": 1.778076658183383e-10,
+      "passed": true
+    },
+    {
+      "id": "sine_d0499_python_qsppack_32_nearest",
+      "state": "rounded",
+      "j": 250,
+      "max_absolute_error": 7.468321599524386e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0499_python_qsppack_32_nearest",
+      "state": "rounded",
+      "j": 499,
+      "max_absolute_error": 1.8787345152372808e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0499_python_qsppack_32_corrected",
+      "state": "original",
+      "j": 0,
+      "max_absolute_error": 1.0331556782945544e-10,
+      "passed": true
+    },
+    {
+      "id": "sine_d0499_python_qsppack_32_corrected",
+      "state": "original",
+      "j": 250,
+      "max_absolute_error": 7.268198598737897e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0499_python_qsppack_32_corrected",
+      "state": "original",
+      "j": 499,
+      "max_absolute_error": 2.1032661407898217e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0499_python_qsppack_32_corrected",
+      "state": "rounded",
+      "j": 0,
+      "max_absolute_error": 1.7664523904430853e-10,
+      "passed": true
+    },
+    {
+      "id": "sine_d0499_python_qsppack_32_corrected",
+      "state": "rounded",
+      "j": 250,
+      "max_absolute_error": 7.293398003530113e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0499_python_qsppack_32_corrected",
+      "state": "rounded",
+      "j": 499,
+      "max_absolute_error": 2.466566214449389e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0499_python_qsppack_32_sigma_delta",
+      "state": "original",
+      "j": 0,
+      "max_absolute_error": 1.0331556782945544e-10,
+      "passed": true
+    },
+    {
+      "id": "sine_d0499_python_qsppack_32_sigma_delta",
+      "state": "original",
+      "j": 250,
+      "max_absolute_error": 7.268198598737897e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0499_python_qsppack_32_sigma_delta",
+      "state": "original",
+      "j": 499,
+      "max_absolute_error": 2.1032661407898217e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0499_python_qsppack_32_sigma_delta",
+      "state": "rounded",
+      "j": 0,
+      "max_absolute_error": 1.1420849446727332e-10,
+      "passed": true
+    },
+    {
+      "id": "sine_d0499_python_qsppack_32_sigma_delta",
+      "state": "rounded",
+      "j": 250,
+      "max_absolute_error": 9.64459136234781e-11,
+      "passed": true
+    },
+    {
+      "id": "sine_d0499_python_qsppack_32_sigma_delta",
+      "state": "rounded",
+      "j": 499,
+      "max_absolute_error": 2.2023294261779212e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0011_pyqsp_32_nearest",
+      "state": "original",
+      "j": 0,
+      "max_absolute_error": 2.1853832600745338e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0011_pyqsp_32_nearest",
+      "state": "original",
+      "j": 6,
+      "max_absolute_error": 2.604899399690825e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0011_pyqsp_32_nearest",
+      "state": "original",
+      "j": 11,
+      "max_absolute_error": 1.839189601611058e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0011_pyqsp_32_nearest",
+      "state": "rounded",
+      "j": 0,
+      "max_absolute_error": 5.72504415191307e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0011_pyqsp_32_nearest",
+      "state": "rounded",
+      "j": 6,
+      "max_absolute_error": 2.6754340352748157e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0011_pyqsp_32_nearest",
+      "state": "rounded",
+      "j": 11,
+      "max_absolute_error": 5.461048836493085e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0011_pyqsp_32_corrected",
+      "state": "original",
+      "j": 0,
+      "max_absolute_error": 2.1853832600745338e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0011_pyqsp_32_corrected",
+      "state": "original",
+      "j": 6,
+      "max_absolute_error": 2.604899399690825e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0011_pyqsp_32_corrected",
+      "state": "original",
+      "j": 11,
+      "max_absolute_error": 1.839189601611058e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0011_pyqsp_32_corrected",
+      "state": "rounded",
+      "j": 0,
+      "max_absolute_error": 5.629190509859281e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0011_pyqsp_32_corrected",
+      "state": "rounded",
+      "j": 6,
+      "max_absolute_error": 2.663138841515014e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0011_pyqsp_32_corrected",
+      "state": "rounded",
+      "j": 11,
+      "max_absolute_error": 5.612798051236202e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0011_pyqsp_32_sigma_delta",
+      "state": "original",
+      "j": 0,
+      "max_absolute_error": 2.1853832600745338e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0011_pyqsp_32_sigma_delta",
+      "state": "original",
+      "j": 6,
+      "max_absolute_error": 2.604899399690825e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0011_pyqsp_32_sigma_delta",
+      "state": "original",
+      "j": 11,
+      "max_absolute_error": 1.839189601611058e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0011_pyqsp_32_sigma_delta",
+      "state": "rounded",
+      "j": 0,
+      "max_absolute_error": 6.167312795507216e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0011_pyqsp_32_sigma_delta",
+      "state": "rounded",
+      "j": 6,
+      "max_absolute_error": 2.44224569452757e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0011_pyqsp_32_sigma_delta",
+      "state": "rounded",
+      "j": 11,
+      "max_absolute_error": 5.183543179205235e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0011_python_qsppack_32_nearest",
+      "state": "original",
+      "j": 0,
+      "max_absolute_error": 2.841528922335413e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0011_python_qsppack_32_nearest",
+      "state": "original",
+      "j": 6,
+      "max_absolute_error": 1.6107904685420123e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0011_python_qsppack_32_nearest",
+      "state": "original",
+      "j": 11,
+      "max_absolute_error": 2.07949063943087e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0011_python_qsppack_32_nearest",
+      "state": "rounded",
+      "j": 0,
+      "max_absolute_error": 2.492804452389248e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0011_python_qsppack_32_nearest",
+      "state": "rounded",
+      "j": 6,
+      "max_absolute_error": 6.15159149815131e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0011_python_qsppack_32_nearest",
+      "state": "rounded",
+      "j": 11,
+      "max_absolute_error": 2.2475121804490396e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0011_python_qsppack_32_corrected",
+      "state": "original",
+      "j": 0,
+      "max_absolute_error": 2.841528922335413e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0011_python_qsppack_32_corrected",
+      "state": "original",
+      "j": 6,
+      "max_absolute_error": 1.6107904685420123e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0011_python_qsppack_32_corrected",
+      "state": "original",
+      "j": 11,
+      "max_absolute_error": 2.07949063943087e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0011_python_qsppack_32_corrected",
+      "state": "rounded",
+      "j": 0,
+      "max_absolute_error": 2.3847738662833102e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0011_python_qsppack_32_corrected",
+      "state": "rounded",
+      "j": 6,
+      "max_absolute_error": 5.629251969425335e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0011_python_qsppack_32_corrected",
+      "state": "rounded",
+      "j": 11,
+      "max_absolute_error": 2.6398978486325098e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0011_python_qsppack_32_sigma_delta",
+      "state": "original",
+      "j": 0,
+      "max_absolute_error": 2.841528922335413e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0011_python_qsppack_32_sigma_delta",
+      "state": "original",
+      "j": 6,
+      "max_absolute_error": 1.6107904685420123e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0011_python_qsppack_32_sigma_delta",
+      "state": "original",
+      "j": 11,
+      "max_absolute_error": 2.07949063943087e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0011_python_qsppack_32_sigma_delta",
+      "state": "rounded",
+      "j": 0,
+      "max_absolute_error": 2.1352677039184496e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0011_python_qsppack_32_sigma_delta",
+      "state": "rounded",
+      "j": 6,
+      "max_absolute_error": 5.58917046899934e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0011_python_qsppack_32_sigma_delta",
+      "state": "rounded",
+      "j": 11,
+      "max_absolute_error": 2.1352604302045317e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0081_pyqsp_32_nearest",
+      "state": "original",
+      "j": 0,
+      "max_absolute_error": 2.3031866634063228e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0081_pyqsp_32_nearest",
+      "state": "original",
+      "j": 41,
+      "max_absolute_error": 2.6277053996049457e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0081_pyqsp_32_nearest",
+      "state": "original",
+      "j": 81,
+      "max_absolute_error": 1.7038629199492677e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0081_pyqsp_32_nearest",
+      "state": "rounded",
+      "j": 0,
+      "max_absolute_error": 5.6139062714708504e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0081_pyqsp_32_nearest",
+      "state": "rounded",
+      "j": 41,
+      "max_absolute_error": 2.1557343105220407e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0081_pyqsp_32_nearest",
+      "state": "rounded",
+      "j": 81,
+      "max_absolute_error": 1.7553201615581727e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0081_pyqsp_32_corrected",
+      "state": "original",
+      "j": 0,
+      "max_absolute_error": 2.3031866634063228e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0081_pyqsp_32_corrected",
+      "state": "original",
+      "j": 41,
+      "max_absolute_error": 2.6277053996049457e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0081_pyqsp_32_corrected",
+      "state": "original",
+      "j": 81,
+      "max_absolute_error": 1.7038629199492677e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0081_pyqsp_32_corrected",
+      "state": "rounded",
+      "j": 0,
+      "max_absolute_error": 5.0533813510667586e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0081_pyqsp_32_corrected",
+      "state": "rounded",
+      "j": 41,
+      "max_absolute_error": 3.0120361975982123e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0081_pyqsp_32_corrected",
+      "state": "rounded",
+      "j": 81,
+      "max_absolute_error": 1.9147995040871258e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0081_pyqsp_32_sigma_delta",
+      "state": "original",
+      "j": 0,
+      "max_absolute_error": 2.3031866634063228e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0081_pyqsp_32_sigma_delta",
+      "state": "original",
+      "j": 41,
+      "max_absolute_error": 2.6277053996049457e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0081_pyqsp_32_sigma_delta",
+      "state": "original",
+      "j": 81,
+      "max_absolute_error": 1.7038629199492677e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0081_pyqsp_32_sigma_delta",
+      "state": "rounded",
+      "j": 0,
+      "max_absolute_error": 4.6041522928449637e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0081_pyqsp_32_sigma_delta",
+      "state": "rounded",
+      "j": 41,
+      "max_absolute_error": 3.2635098189894494e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0081_pyqsp_32_sigma_delta",
+      "state": "rounded",
+      "j": 81,
+      "max_absolute_error": 1.6762791923406906e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0081_python_qsppack_32_nearest",
+      "state": "original",
+      "j": 0,
+      "max_absolute_error": 2.977307210902191e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0081_python_qsppack_32_nearest",
+      "state": "original",
+      "j": 41,
+      "max_absolute_error": 2.8674867463407302e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0081_python_qsppack_32_nearest",
+      "state": "original",
+      "j": 81,
+      "max_absolute_error": 2.248841736698304e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0081_python_qsppack_32_nearest",
+      "state": "rounded",
+      "j": 0,
+      "max_absolute_error": 7.420948544974812e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0081_python_qsppack_32_nearest",
+      "state": "rounded",
+      "j": 41,
+      "max_absolute_error": 4.324735942654847e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0081_python_qsppack_32_nearest",
+      "state": "rounded",
+      "j": 81,
+      "max_absolute_error": 2.432918412714209e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0081_python_qsppack_32_corrected",
+      "state": "original",
+      "j": 0,
+      "max_absolute_error": 2.977307210902191e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0081_python_qsppack_32_corrected",
+      "state": "original",
+      "j": 41,
+      "max_absolute_error": 2.8674867463407302e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0081_python_qsppack_32_corrected",
+      "state": "original",
+      "j": 81,
+      "max_absolute_error": 2.248841736698304e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0081_python_qsppack_32_corrected",
+      "state": "rounded",
+      "j": 0,
+      "max_absolute_error": 7.449847728057445e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0081_python_qsppack_32_corrected",
+      "state": "rounded",
+      "j": 41,
+      "max_absolute_error": 3.9452847671149087e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0081_python_qsppack_32_corrected",
+      "state": "rounded",
+      "j": 81,
+      "max_absolute_error": 2.655824645378409e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0081_python_qsppack_32_sigma_delta",
+      "state": "original",
+      "j": 0,
+      "max_absolute_error": 2.977307210902191e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0081_python_qsppack_32_sigma_delta",
+      "state": "original",
+      "j": 41,
+      "max_absolute_error": 2.8674867463407302e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0081_python_qsppack_32_sigma_delta",
+      "state": "original",
+      "j": 81,
+      "max_absolute_error": 2.248841736698304e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0081_python_qsppack_32_sigma_delta",
+      "state": "rounded",
+      "j": 0,
+      "max_absolute_error": 8.545549816580663e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0081_python_qsppack_32_sigma_delta",
+      "state": "rounded",
+      "j": 41,
+      "max_absolute_error": 8.296431836229861e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0081_python_qsppack_32_sigma_delta",
+      "state": "rounded",
+      "j": 81,
+      "max_absolute_error": 2.9675870458582464e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0499_pyqsp_32_nearest",
+      "state": "original",
+      "j": 0,
+      "max_absolute_error": 9.31478997022048e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0499_pyqsp_32_nearest",
+      "state": "original",
+      "j": 250,
+      "max_absolute_error": 2.0301334479324028e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0499_pyqsp_32_nearest",
+      "state": "original",
+      "j": 499,
+      "max_absolute_error": 1.7899873141002776e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0499_pyqsp_32_nearest",
+      "state": "rounded",
+      "j": 0,
+      "max_absolute_error": 1.0709248837783474e-10,
+      "passed": true
+    },
+    {
+      "id": "sign_d0499_pyqsp_32_nearest",
+      "state": "rounded",
+      "j": 250,
+      "max_absolute_error": 6.381551917877326e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0499_pyqsp_32_nearest",
+      "state": "rounded",
+      "j": 499,
+      "max_absolute_error": 5.263503871609063e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0499_pyqsp_32_corrected",
+      "state": "original",
+      "j": 0,
+      "max_absolute_error": 9.31478997022048e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0499_pyqsp_32_corrected",
+      "state": "original",
+      "j": 250,
+      "max_absolute_error": 2.0301334479324028e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0499_pyqsp_32_corrected",
+      "state": "original",
+      "j": 499,
+      "max_absolute_error": 1.7899873141002776e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0499_pyqsp_32_corrected",
+      "state": "rounded",
+      "j": 0,
+      "max_absolute_error": 1.0490843516611482e-10,
+      "passed": true
+    },
+    {
+      "id": "sign_d0499_pyqsp_32_corrected",
+      "state": "rounded",
+      "j": 250,
+      "max_absolute_error": 6.550056848818099e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0499_pyqsp_32_corrected",
+      "state": "rounded",
+      "j": 499,
+      "max_absolute_error": 5.2753754571594903e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0499_pyqsp_32_sigma_delta",
+      "state": "original",
+      "j": 0,
+      "max_absolute_error": 9.31478997022048e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0499_pyqsp_32_sigma_delta",
+      "state": "original",
+      "j": 250,
+      "max_absolute_error": 2.0301334479324028e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0499_pyqsp_32_sigma_delta",
+      "state": "original",
+      "j": 499,
+      "max_absolute_error": 1.7899873141002776e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0499_pyqsp_32_sigma_delta",
+      "state": "rounded",
+      "j": 0,
+      "max_absolute_error": 7.571443650537763e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0499_pyqsp_32_sigma_delta",
+      "state": "rounded",
+      "j": 250,
+      "max_absolute_error": 4.937620986734337e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0499_pyqsp_32_sigma_delta",
+      "state": "rounded",
+      "j": 499,
+      "max_absolute_error": 5.532305741381624e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0499_python_qsppack_32_nearest",
+      "state": "original",
+      "j": 0,
+      "max_absolute_error": 1.0520021149636342e-10,
+      "passed": true
+    },
+    {
+      "id": "sign_d0499_python_qsppack_32_nearest",
+      "state": "original",
+      "j": 250,
+      "max_absolute_error": 1.4405473887928807e-10,
+      "passed": true
+    },
+    {
+      "id": "sign_d0499_python_qsppack_32_nearest",
+      "state": "original",
+      "j": 499,
+      "max_absolute_error": 2.0265021713523718e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0499_python_qsppack_32_nearest",
+      "state": "rounded",
+      "j": 0,
+      "max_absolute_error": 1.2916595489718706e-10,
+      "passed": true
+    },
+    {
+      "id": "sign_d0499_python_qsppack_32_nearest",
+      "state": "rounded",
+      "j": 250,
+      "max_absolute_error": 1.1697373597816822e-10,
+      "passed": true
+    },
+    {
+      "id": "sign_d0499_python_qsppack_32_nearest",
+      "state": "rounded",
+      "j": 499,
+      "max_absolute_error": 2.0508984190389554e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0499_python_qsppack_32_corrected",
+      "state": "original",
+      "j": 0,
+      "max_absolute_error": 1.0520021149636342e-10,
+      "passed": true
+    },
+    {
+      "id": "sign_d0499_python_qsppack_32_corrected",
+      "state": "original",
+      "j": 250,
+      "max_absolute_error": 1.4405473887928807e-10,
+      "passed": true
+    },
+    {
+      "id": "sign_d0499_python_qsppack_32_corrected",
+      "state": "original",
+      "j": 499,
+      "max_absolute_error": 2.0265021713523718e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0499_python_qsppack_32_corrected",
+      "state": "rounded",
+      "j": 0,
+      "max_absolute_error": 1.3571694708761228e-10,
+      "passed": true
+    },
+    {
+      "id": "sign_d0499_python_qsppack_32_corrected",
+      "state": "rounded",
+      "j": 250,
+      "max_absolute_error": 1.2065082023129423e-10,
+      "passed": true
+    },
+    {
+      "id": "sign_d0499_python_qsppack_32_corrected",
+      "state": "rounded",
+      "j": 499,
+      "max_absolute_error": 1.920593352537319e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0499_python_qsppack_32_sigma_delta",
+      "state": "original",
+      "j": 0,
+      "max_absolute_error": 1.0520021149636342e-10,
+      "passed": true
+    },
+    {
+      "id": "sign_d0499_python_qsppack_32_sigma_delta",
+      "state": "original",
+      "j": 250,
+      "max_absolute_error": 1.4405473887928807e-10,
+      "passed": true
+    },
+    {
+      "id": "sign_d0499_python_qsppack_32_sigma_delta",
+      "state": "original",
+      "j": 499,
+      "max_absolute_error": 2.0265021713523718e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0499_python_qsppack_32_sigma_delta",
+      "state": "rounded",
+      "j": 0,
+      "max_absolute_error": 7.000687596536264e-11,
+      "passed": true
+    },
+    {
+      "id": "sign_d0499_python_qsppack_32_sigma_delta",
+      "state": "rounded",
+      "j": 250,
+      "max_absolute_error": 1.2240932323377517e-10,
+      "passed": true
+    },
+    {
+      "id": "sign_d0499_python_qsppack_32_sigma_delta",
+      "state": "rounded",
+      "j": 499,
+      "max_absolute_error": 2.035661258206552e-11,
+      "passed": true
+    }
+  ],
+  "hand_checks": [
+    {
+      "degree": 0,
+      "x": -1.0,
+      "error": 0.0
+    },
+    {
+      "degree": 0,
+      "x": 0.0,
+      "error": 0.0
+    },
+    {
+      "degree": 0,
+      "x": 1.0,
+      "error": 0.0
+    },
+    {
+      "degree": 1,
+      "x": -1.0,
+      "error": 5.551115123125783e-17
+    },
+    {
+      "degree": 1,
+      "x": 0.0,
+      "error": 0.0
+    },
+    {
+      "degree": 1,
+      "x": 1.0,
+      "error": 5.551115123125783e-17
+    },
+    {
+      "degree": 2,
+      "x": -1.0,
+      "error": 1.1102230246251565e-16
+    },
+    {
+      "degree": 2,
+      "x": 0.0,
+      "error": 1.2412670766236366e-16
+    },
+    {
+      "degree": 2,
+      "x": 1.0,
+      "error": 1.1102230246251565e-16
+    },
+    {
+      "degree": 3,
+      "x": -1.0,
+      "error": 2.2887833992611187e-16
+    },
+    {
+      "degree": 3,
+      "x": 0.0,
+      "error": 0.0
+    },
+    {
+      "degree": 3,
+      "x": 1.0,
+      "error": 2.2887833992611187e-16
+    }
+  ],
+  "finite_difference_tolerance": {
+    "atol": 2e-08,
+    "rtol": 2e-07,
+    "h": 1e-05
+  },
+  "precision_digits": [
+    40,
+    70
+  ],
+  "stability_atol": 1e-35,
+  "double_absolute_tolerance": 2e-12,
+  "precision_rows": 552,
+  "precision_configurations": 36,
+  "sensitivity_configurations": 54,
+  "max_absolute_discrepancy": 4.653271794548226e-15,
+  "double_tolerance_failures": [],
+  "max_stability_absolute": 5.070146515717523e-40,
+  "floor_rows": 0,
+  "limitations": [
+    "Spot checks only; not full high-precision grids or continuous bounds.",
+    "Stored binary64 phase and x inputs are converted exactly via integer ratios; this does not recover pre-storage solver phases.",
+    "MATLAB execution and supervisor approval remain open."
+  ],
+  "output_sha256": {
+    "sensitivity_profiles.npz": "03a84d76d6e3b248e0219de622444c50c3095b95e8b33644d0c93f936589db75",
+    "high_precision_checks.csv": "697aa112304894530af4781d5df145ecd70d9acff62877a2dd865b5791aa5404"
+  }
+}

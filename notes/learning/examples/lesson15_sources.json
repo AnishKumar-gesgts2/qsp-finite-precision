@@ -1,0 +1,15 @@
+{
+  "configuration_ids": [
+    "cosine_d0010_pyqsp_32_nearest",
+    "cosine_d0500_pyqsp_32_nearest",
+    "sign_d0499_pyqsp_32_nearest"
+  ],
+  "source_sha256": {
+    "results\\stage4\\measurements.csv": "de5d22e62de9dbbfb6e4a2c2fb38b417e9d6daaf23ad6668939b39dd0cb9f31f",
+    "results\\stage4\\autocorrelations.npz": "a550b4c0deba37a5bed3517033cbf426b69264b1872a6392738f8b7b0f06899e",
+    "results\\stage4\\sensitivity_profiles.npz": "03a84d76d6e3b248e0219de622444c50c3095b95e8b33644d0c93f936589db75",
+    "results\\stage4\\sensitivity_precision_metadata.json": "a18ea5a49859e871f6ce1aa8e51d3c7a89aa7cbf29c3bf616e199f5505554c6b",
+    "results\\stage4\\high_precision_checks.csv": "697aa112304894530af4781d5df145ecd70d9acff62877a2dd865b5791aa5404"
+  },
+  "note_sha256": "494fdd73ae22e01d19b661a6dc689ae0d8a6e60632e21f47615fa50d0e2e4eac"
+}

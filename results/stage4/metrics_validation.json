@@ -1,0 +1,19 @@
+{
+  "command": [
+    ".venv/Scripts/python.exe",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests/stage4",
+    "-v"
+  ],
+  "exit_code": 0,
+  "output": "test_constant_policy (test_correlations.Correlations.test_constant_policy) ... ok\ntest_hand_calculation (test_correlations.Correlations.test_hand_calculation) ... ok\ntest_invalid (test_correlations.Correlations.test_invalid) ... ok\ntest_offset_scale_and_alternation (test_correlations.Correlations.test_offset_scale_and_alternation) ... ok\ntest_saved_artifacts (test_correlations.Correlations.test_saved_artifacts) ... ok\n\n----------------------------------------------------------------------\nRan 5 tests in 0.364s\n\nOK\n",
+  "sha256": {
+    "results/stage4/metrics_audit.json": "91c04daeea5648648961ffd75cc6ab9a10f9050300c820ad907846fba16f9e9a",
+    "results/stage4/autocorrelations.npz": "a550b4c0deba37a5bed3517033cbf426b69264b1872a6392738f8b7b0f06899e",
+    "results/stage4/audited_measurements.csv": "693de1e12d75d04000c3912841d9f2ca1d19fd195f499caf71218449d8677b39",
+    "tests/stage4/test_correlations.py": "c286e922119d8fa9865d91cb080be506df31e7db125021ac582652d57bc29744"
+  }
+}

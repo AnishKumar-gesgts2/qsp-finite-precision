@@ -38,6 +38,8 @@ Allow about 20–40 minutes for an initial discussion, with additional time for 
 | [[11 - Error Bounds and Correlations]] | When do small phase errors add or cancel? | Derive endpoint formulas and linear versus square-root benchmarks. |
 | [[12 - Sigma Delta and Sensitivity]] | Why can carrying a residual improve accuracy? | Understand partial sums, sensitivities, and interior limitations. |
 | [[13 - Designing and Interpreting Experiments]] | How do we answer the question fairly? | Prepare Stages 4–5 and interpret precision budgets. |
+| [[14 - Measuring the Realized Error]] | How do we measure phase-storage error reliably? | Prepare Stage 4 metrics, correlations, sensitivities, and precision checks. |
+| [[15 - Reading the Stage 4 Results]] | What do my saved results actually show? | Walk through measured metrics, correlations, sensitivity profiles and precision checks without inferring Stage 5 conclusions. |
 
 ## Navigation and continued teaching
 
