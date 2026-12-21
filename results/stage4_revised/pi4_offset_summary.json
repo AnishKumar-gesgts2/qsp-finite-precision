@@ -1,0 +1,7 @@
+{
+  "rows": 64,
+  "seconds": 112.00407361984253,
+  "grid": "fit (33(d+1) Lobatto)",
+  "recipe": "phi_hat = round(phi + c, k) - c",
+  "worst_case": "(d+1) h / 2"
+}

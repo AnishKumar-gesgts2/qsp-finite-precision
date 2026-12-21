@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "master_seed": 2026121404,
+  "n_draws": 40,
+  "cov_draws": 400,
+  "cov_subset": [
+    "cosine_d0500_pyqsp",
+    "cosine_d0160_python_qsppack",
+    "sine_d0499_pyqsp",
+    "sine_d0161_python_qsppack",
+    "sign_d0499_pyqsp",
+    "sign_d0161_python_qsppack"
+  ],
+  "design_rows": 30996,
+  "configurations": 756,
+  "h_seed_mismatches_vs_ensemble_draws": 0,
+  "recorded_draws_checked": 10080,
+  "covariance_rows": 108,
+  "seconds": 46.9,
+  "numpy": "2.4.6",
+  "source_hashes": {
+    "experiments/stage4_revised/run_correlations.py": "e1dc347bd8a30abf56eb6303535ccf596d47c9036e8c21e4a5a8fa352fb498ff",
+    "experiments/stage4_revised/correlation_common.py": "eaea80fc7ea0348e4cc64a6d470114682aecb57dbb849ca1344047884c6d3e3e",
+    "experiments/stage4_revised/ensemble_common.py": "e7afd305db42680109e7233a34d23565e9d25c376c1a88d3e1c35aba621762cd",
+    "experiments/stage4_revised/revised_common.py": "ed809f9cef0054bb0dc490312424e6308cead8949089914ca67a76901be791e1",
+    "src/qsp_finite_precision/stage4_correlations.py": "6e730d5eb985099960b90f4671277e2893afed0294f1f9f4bc843ebcc5041266",
+    "src/qsp_finite_precision/stage1/forward.py": "d73028da8ec4942c042bcb4c612d179e3968cb2075dac051e65c3080af6068b9",
+    "results/stage2/summary.json": "e02c6693d1828e9d142b816e17a32d4af49da5464f96c30992acd35cf83606c3",
+    "results/stage4_revised/ensemble_draws.csv": "3bbabe747a8af323b14a3ca7f65b8c58b1e77fccfdf9f3a28cccea70c6f163a0"
+  },
+  "correlations_csv_sha256": "fc6b74da7cc9c213ba3f84d430afe3e5c0af1b3ccec64b59d7c30b6ea21017b1",
+  "covariance_ratios_csv_sha256": "65f9b063078a6900fa25b1a84fe7e69da871a8e7d33767f49a16a9813d4b744b"
+}

@@ -1,0 +1,45 @@
+{
+ "rows": 120,
+ "core_rows": 72,
+ "lists": 12,
+ "lists_with_d_ge_320": [
+  "cosine_d0320_pyqsp",
+  "cosine_d0320_python_qsppack",
+  "cosine_d0500_pyqsp",
+  "cosine_d0500_python_qsppack",
+  "sine_d0321_pyqsp",
+  "sine_d0321_python_qsppack",
+  "sine_d0499_pyqsp",
+  "sine_d0499_python_qsppack",
+  "sign_d0321_pyqsp",
+  "sign_d0321_python_qsppack",
+  "sign_d0499_pyqsp",
+  "sign_d0499_python_qsppack"
+ ],
+ "core_bits_present": {
+  "16": 36,
+  "32": 36
+ },
+ "certified_ge_sampled_all_rows": true,
+ "certified_ge_first_pass_sampled_all_rows": true,
+ "min_certified_over_sampled": 1.049815374122888,
+ "max_certified_over_sampled": 1.0498741442070776,
+ "max_ball_radius": 5.566096331495629e-83,
+ "max_abs_binary64_minus_ball_mid": 3.028827189055505e-15,
+ "certified_over_part1_fit_certified_min": 0.9995309503434973,
+ "certified_over_part1_fit_certified_max": 1.0003315699617639,
+ "grid_points_per_degree": 33,
+ "python_flint": "0.9.0",
+ "mpmath_crosscheck": {
+  "points": 184,
+  "configs": 36,
+  "all_mp70_within_ball": true,
+  "max_abs_diff_vs_mp70": 2.9787409134829037e-70,
+  "max_abs_diff_vs_mp40": 2.823166604068847e-40,
+  "max_abs_diff_vs_binary64": 3.937985556067935e-15,
+  "max_ball_radius": 4.269410387693685e-115,
+  "points_with_certified_bound": 122,
+  "certified_ge_every_point_where_available": true,
+  "precision_bits": 640
+ }
+}

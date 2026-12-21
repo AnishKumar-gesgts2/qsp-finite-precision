@@ -40,6 +40,7 @@ Allow about 20–40 minutes for an initial discussion, with additional time for 
 | [[13 - Designing and Interpreting Experiments]] | How do we answer the question fairly? | Prepare Stages 4–5 and interpret precision budgets. |
 | [[14 - Measuring the Realized Error]] | How do we measure phase-storage error reliably? | Prepare Stage 4 metrics, correlations, sensitivities, and precision checks. |
 | [[15 - Reading the Stage 4 Results]] | What do my saved results actually show? | Walk through measured metrics, correlations, sensitivity profiles and precision checks without inferring Stage 5 conclusions. |
+| [[16 - Prof. Hen's Feedback on Stage 4]] | What did Prof. Hen say about Stage 4, and why? | Error bars from grid-step ensembles, the mirror correlation, the sigma-delta endpoint theorem vs the interior hypothesis, and the π/4 offset lead, with worked examples. |
 
 ## Navigation and continued teaching
 

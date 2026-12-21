@@ -20,6 +20,7 @@ Return to [[Learning Path]]. Reading, discussing, and independently solving are 
 | [[13 - Designing and Interpreting Experiments]] | ☐ | ☐ | ☐ | |
 | [[14 - Measuring the Realized Error]] | ☐ | ☐ | ☐ | |
 | [[15 - Reading the Stage 4 Results]] | ☐ | ☐ | ☐ | |
+| [[16 - Prof. Hen's Feedback on Stage 4]] | ☐ | ☐ | ☐ | |
 
 ## Current position
 

@@ -16,3 +16,15 @@ __pycache__/
 Thumbs.db
 /references/QSP_project.docx
 /references/QSP_project.pdf
+
+# Stage 4 (revised): large raw/intermediate outputs stay local.
+# Rebuild them with: python experiments/stage4_revised/regenerate_all.py
+/results/stage4_revised/*_chunks/
+/results/stage4_revised/gaps_*/
+/results/stage4_revised/offsets_sweep.csv
+/results/stage4_revised/schemes_draws.csv
+/results/stage4_revised/ensemble_draws.csv
+/results/stage4_revised/correlation_draws.csv
+/results/stage4_revised/*.log
+/results/stage4_revised/sweep_run.done
+/results/stage4_revised/sweep_run.cmd

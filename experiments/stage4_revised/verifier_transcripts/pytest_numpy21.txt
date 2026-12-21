@@ -1,0 +1,18 @@
+﻿......................................................... [ 54%]
+.......................................F.......                          [100%]
+================================== FAILURES ===================================
+_______________ Regeneration.test_tables_regenerate_identically _______________
+
+self = <test_analysis.Regeneration testMethod=test_tables_regenerate_identically>
+
+    def test_tables_regenerate_identically(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            analyze.run(Path(tmp) / 'figures', Path(tmp) / 'tables')
+            for p in sorted(TABLES.glob('*')):
+>               self.assertEqual((Path(tmp) / 'tables' / p.name).read_bytes(), p.read_bytes(), p.name)
+E               AssertionError: b'fam[404 chars]8615788,0.6109933099574291,0.7534555415839741,[90486 chars]\r\n' != b'fam[404 chars]8615796,0.6109933099574291,0.7534555415839741,[90477 chars]\r\n' : q1_fits.csv
+
+tests\stage5\test_analysis.py:217: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/stage5/test_analysis.py::Regeneration::test_tables_regenerate_identically
+1 failed, 103 passed, 15 subtests passed in 28.45s

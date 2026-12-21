@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "master_seed": 2026121404,
+  "jobs": 82,
+  "rows": 336,
+  "generation_failures": [],
+  "rows_meeting_baseline": 256,
+  "numpy": "2.4.6",
+  "sweep_csv_sha256": "b3346f48611ebb57024b37dc5b883f55620e64a5c338257baf5f1255e78a3120",
+  "trends_csv_sha256": "6aa56a2a7332320c85302facb64503528e6c6a69cd959d1aa695c4478b012008",
+  "source_hashes": {
+    "experiments/stage4_revised/run_fixed_degree_sweep.py": "238f5864fa66aa0e4080f00ac1cd7a41669bfe2cfa47276a37716b72ce815572",
+    "experiments/stage4_revised/ensemble_common.py": "e7afd305db42680109e7233a34d23565e9d25c376c1a88d3e1c35aba621762cd",
+    "experiments/stage4_revised/revised_common.py": "ed809f9cef0054bb0dc490312424e6308cead8949089914ca67a76901be791e1",
+    "src/qsp_finite_precision/stage2/targets.py": "b23a2f3899c67e878c88d2f262f787d8041bab6830be394034708e8681b0d54a",
+    "src/qsp_finite_precision/stage2/library.py": "9740eedf1400300bc56db828d96d0ba37add29a0c34e6d478876880dac70de64",
+    "results/stage2/summary.json": "e02c6693d1828e9d142b816e17a32d4af49da5464f96c30992acd35cf83606c3"
+  }
+}

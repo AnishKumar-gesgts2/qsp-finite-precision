@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "master_seed": 2026121404,
+  "lists": [
+    "cosine_d0500_pyqsp",
+    "cosine_d0160_python_qsppack",
+    "sine_d0499_pyqsp",
+    "sine_d0161_python_qsppack",
+    "sign_d0499_pyqsp",
+    "sign_d0161_python_qsppack"
+  ],
+  "schemes": [
+    "nearest",
+    "corrected",
+    "sigma_delta",
+    "sym_corrected",
+    "sym_sigma_delta",
+    "dither"
+  ],
+  "rows_per_design": 11700,
+  "configurations": 432,
+  "numpy": "2.4.6",
+  "sensitivities_csv_sha256": "8258b4b07de4f5ec2a6a6f3c15b81636d627fa810a0771668add4e1be4952f80",
+  "sensitivities_tv_csv_sha256": "2a3851c9ca55c7f85a2b7c2caf8812e760b9b2f8bf04371bce674605fc6ee0e5",
+  "source_hashes": {
+    "experiments/stage4_revised/run_sensitivities.py": "e1696d329950246c495f7010b5facee95e2485ef9fc5e1f1dea1bc418bb0686a",
+    "experiments/stage4_revised/sens_common.py": "651bf7e47602bec7246492ab990bc440a99f3407b5f08dc2ef5094e3aa48f1d7",
+    "experiments/stage4_revised/correlation_common.py": "eaea80fc7ea0348e4cc64a6d470114682aecb57dbb849ca1344047884c6d3e3e",
+    "experiments/stage4_revised/new_schemes.py": "00a014563db65aeaed7c36ede0c28049355b8bbc8ffbaee32b74c6460b73199b",
+    "experiments/stage4_revised/ensemble_common.py": "e7afd305db42680109e7233a34d23565e9d25c376c1a88d3e1c35aba621762cd",
+    "results/stage2/summary.json": "e02c6693d1828e9d142b816e17a32d4af49da5464f96c30992acd35cf83606c3"
+  }
+}

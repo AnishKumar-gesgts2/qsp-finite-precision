@@ -1,0 +1,128 @@
+{
+ "correlations": {
+  "canonical": {
+   "experiments/stage4_revised/correlations.csv": "fc6b74da7cc9c213ba3f84d430afe3e5c0af1b3ccec64b59d7c30b6ea21017b1",
+   "experiments/stage4_revised/covariance_ratios.csv": "65f9b063078a6900fa25b1a84fe7e69da871a8e7d33767f49a16a9813d4b744b",
+   "results/stage4_revised/correlation_draws.csv": "d3c46b53010d43e6c588b1ccbd2f89dd525487d246da4d981ed53780f6759367",
+   "results/stage4_revised/correlation_summary.json": "5a52ad61a816665919fbc9321710797121e6f6f870673010a5b985fdb4158950"
+  },
+  "fingerprint": "195b9f69ba6ec9da44556f889932b96b4c50ddd9210b92c0e8b434aabe0595eb",
+  "finished": "2026-12-15T11:50:13",
+  "mode": "full",
+  "status": "ok"
+ },
+ "ensembles": {
+  "canonical": {
+   "experiments/stage4_revised/ensembles.csv": "2fbbd1208f537f1744d3061d22189b8646666b7c4ba7c005d3e7b47d1c5868cd",
+   "results/stage4_revised/ensemble_chunks/": "815df5e48fe68b7d240b6b2f1ac5e52ceb8273e1bb16d5d283845a56fa890645",
+   "results/stage4_revised/ensemble_draws.csv": "3bbabe747a8af323b14a3ca7f65b8c58b1e77fccfdf9f3a28cccea70c6f163a0",
+   "results/stage4_revised/ensemble_summary.json": "b00b440bd89f57687fb3eb88e93f569b6f00c8b9a2c0db92716c9da90df738c4"
+  },
+  "fingerprint": "adb093aa78b5f077cba724508fa814cfa250cfd2d87b977ce08c4355d03794ce",
+  "finished": "2026-12-15T11:49:25",
+  "mode": "full",
+  "status": "ok"
+ },
+ "flint": {
+  "canonical": {
+   "results/stage4_revised/flint_chunks/": "e91d0c749a00ab66b13f06db8efe3bc5f0f1c83671c23f5a775259736905981b",
+   "results/stage4_revised/flint_enclosures.csv": "cb7afb59fec77f790810388ee7091bd75053033224384d2642f91683316ed0ba",
+   "results/stage4_revised/flint_mpmath_crosscheck.csv": "55e7ace89b9738ab7b5a4817466038bfe7fa68d94a39c2dcfceb60366ea7fbd0",
+   "results/stage4_revised/flint_summary.json": "9c542eb86057f93ba5597b30020ae62599729302a04e2cc49ec5c84d50fd5d8e"
+  },
+  "fingerprint": "1bf7eb39360a78648af698043bf0ec5315bf0d406f9cd08d27afeb5defe9bf68",
+  "finished": "2026-12-15T11:18:19",
+  "mode": "full",
+  "status": "ok"
+ },
+ "offsets": {
+  "canonical": {
+   "results/stage4_revised/offsets_chunks/": "082ac0c1af38de9e28294362927685476bae01be2488b290f09321a7e662c63e",
+   "results/stage4_revised/offsets_conversion_check.json": "9244eabd51f1b687c021e5e5d73d7a3362babc047dce66118612e8ca681731c3",
+   "results/stage4_revised/offsets_fit_summary.json": "5d7f72d0f9d7c361491d0c95d2378192329dc2a584772c7f654e2921f22c0564",
+   "results/stage4_revised/offsets_fits.csv": "e9c1eb9866337d9886c00b98571eaf685bb8ab6e93b7ad0de3d775fc95a45582",
+   "results/stage4_revised/offsets_lists/": "10ee68032ee1649669b866ae614dbb0be81cd3fb9d3cf5b70014f18cc276f342",
+   "results/stage4_revised/offsets_lists_summary.json": "bb798fe02f392f2c8b6b7ab299a2772c3e133626f06f5ea02d8b60eef3765e4d",
+   "results/stage4_revised/offsets_mechanism.json": "0f3b0230047661e49a174028a89bbb7a0f04818129864acec497c7915e240ad4",
+   "results/stage4_revised/offsets_sweep.csv": "35e8b83570b626c54c41c32afd9b5f92a728eb650b55e0388ac0ad04d96d5d8e",
+   "results/stage4_revised/offsets_tables.md": "12f1e4b60b129cd6406527c4a84b833d4196403756bb7c19e0ca4cdde642554d"
+  },
+  "fingerprint": "1c7664eb89f1c4b6359696f7f6afbd6d326c93ba9d39aa69461b2f5d1dcb23e3",
+  "finished": "2026-12-15T11:20:35",
+  "mode": "full",
+  "status": "ok"
+ },
+ "part1": {
+  "canonical": {
+   "results/stage4_revised/part1_measurements.csv": "a0c5575736eac080246bbf8d2ff954cf781271eba36a04aeb39fb2ce902d7bbb",
+   "results/stage4_revised/part1_summary.json": "fb1bc695d57baf7c011e222c5cf906404d92ed00a715d1d4c45575fe0d6693b3"
+  },
+  "fingerprint": "58bf164ea65486fde49b2b083368a491468d423a64a0cd165b5c1094766acfe7",
+  "finished": "2026-12-15T11:16:05",
+  "mode": "full",
+  "status": "ok"
+ },
+ "pi4": {
+  "canonical": {
+   "results/stage4_revised/pi4_offset.csv": "6088cc10cf8634bb7e46f8c35b322bdc2411ba399899ed4c0e69c0996dc6bd15",
+   "results/stage4_revised/pi4_offset_summary.json": "b87fe0b245d4c0bf11e5ba10dc18e9b6e30994b8746ecb2e84993dedce7bf054"
+  },
+  "fingerprint": "9dc1ea0fd2ac8807ca1b2d54419cb58b6b1af03f911eacd77889603f6eb5dd42",
+  "finished": "2026-12-15T11:20:17",
+  "mode": "full",
+  "status": "ok"
+ },
+ "results_all": {
+  "canonical": {
+   "results/stage4_revised/results_all.csv": "7a3fd2bfa8dc5589b939ab7f89e938b15f6b0a8adffc42dd9c3dff34bfb05ca9"
+  },
+  "fingerprint": "297e937a696b41f7f68e062050970976bf85a93eb0f90d4ebea826f5515ce8a9",
+  "finished": "2026-12-15T11:50:17",
+  "mode": "full",
+  "status": "ok"
+ },
+ "schemes": {
+  "canonical": {
+   "experiments/stage4_revised/ensembles_new_schemes.csv": "b1596c8fe5ca9e916d805a3b15fc312801926426c6d6caa52f9fa7ae9666104b",
+   "results/stage4_revised/schemes_chunks/": "56be1522bcb3d679dd093404a3363ca21e8bd45a70695bd30df36713032b6e18",
+   "results/stage4_revised/schemes_draws.csv": "95ed53a13e761dd289bf9a174027f2c7ca0a292502bbda36d2eccc13c19ac406",
+   "results/stage4_revised/schemes_summary.json": "66599c4c7ec4ff5a1b7798cbabc882244e1bbd513e230a5c00b7da6f59261376"
+  },
+  "fingerprint": "2704de1dffc992c32436d2100b300d5083b406167ca00a03d998bd81c51f6b81",
+  "finished": "2026-12-15T11:17:02",
+  "mode": "full",
+  "status": "ok"
+ },
+ "sens": {
+  "canonical": {
+   "experiments/stage4_revised/sensitivities.csv": "8258b4b07de4f5ec2a6a6f3c15b81636d627fa810a0771668add4e1be4952f80",
+   "experiments/stage4_revised/sensitivities_tv.csv": "2a3851c9ca55c7f85a2b7c2caf8812e760b9b2f8bf04371bce674605fc6ee0e5",
+   "results/stage4_revised/sens_chunks/": "bd4920c586705c4f7dcdc2aa5e86739ef6d6ad984e7137c216f7c13fba9c6eef",
+   "results/stage4_revised/sens_summary.json": "75f66cca6915cdc1d79585ac7f283a08615cd388261706f99ff867eabade4a7c"
+  },
+  "fingerprint": "9cb5d439f55b6601ff651ef92a4df0d22d5bb8d983e6d9891f2b43f2b5acc697",
+  "finished": "2026-12-15T11:18:21",
+  "mode": "full",
+  "status": "ok"
+ },
+ "stage2_verify": {
+  "canonical": {},
+  "fingerprint": "55ce2394fc1ff48619e7c985350d71a19dd753f0d4129e72c7670569015bee94",
+  "finished": "2026-12-15T11:15:28",
+  "mode": "full",
+  "status": "ok"
+ },
+ "sweep": {
+  "canonical": {
+   "experiments/stage4_revised/sweep_fixed_degree.csv": "b3346f48611ebb57024b37dc5b883f55620e64a5c338257baf5f1255e78a3120",
+   "experiments/stage4_revised/sweep_trends.csv": "6aa56a2a7332320c85302facb64503528e6c6a69cd959d1aa695c4478b012008",
+   "results/stage4_revised/sens_sweep_headlines.json": "c03ac7a6e046e18d410bc19b6627d53a4e61808e8b159d24808a2ae2d57fece2",
+   "results/stage4_revised/sweep_chunks/": "fa1504781ece4bce2523a75b07215c00bc2f38de37a82401a6a1897c4978a7be",
+   "results/stage4_revised/sweep_summary.json": "ab04f9403cc6275407e39467c3b3a8deb7e76436c879af402ed0f5ec5d635085"
+  },
+  "fingerprint": "c80e41d121a3ff90f78e966e95add06ff92e87b0010fc2a52c0fb2a5a3a9faa5",
+  "finished": "2026-12-15T11:18:25",
+  "mode": "full",
+  "status": "ok"
+ }
+}

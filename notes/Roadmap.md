@@ -21,8 +21,12 @@ Learning preparation: follow [[learning/Learning Path|Learning Path]] and record
 - [ ] Original MATLAB QSPPACK numerical cross-check: **unable to complete in MATLAB Online** before code execution. The user authorized deferral on 2026-10-24; [attempt record](../results/stage2/matlab_execution_status.json). Python QSPPACK does not silently replace it.
 - [ ] Review the Stage 2 checkpoint with the project supervisor.
 - [x] Stage 3: implement and run the three core quantization schemes experimentally under user authorization; [methods and results](../experiments/stage3/README.md). Supervisor checkpoint remains pending.
-- [ ] Stage 4: measure separate error metrics and validate numerical precision.
+- [x] Stage 4 measurement implementation: 756 audited configurations, correlations, 54 sensitivity and 36 high-precision configurations; [joined table and checks](../experiments/stage4/README.md). Measured and internally reviewed.
+- [ ] Stage 4 final workflow acceptance; supervisor review and original MATLAB cross-check remain pending.
 - [ ] Stage 5: analyze scaling, correlations, noise shaping, and required bits.
+  - [x] Analysis implemented 2026-12-08: five questions answered with two regenerable figures each, fits with uncertainties, supplementary integer bit sweep and sensitivity/reference computations; [methods and answers](../experiments/stage5/README.md). 23 Stage 5 tests pass (after the second revision).
+  - [x] Internal review of the Stage 5 analysis: two reviews returned REVISE (2026-12-08); both sets of fixes applied the same day; the re-review and the final acceptance review passed the same day (workflow 61c7b10a).
+  - [ ] Written report (the student's) and supervisor review (pending).
 - [ ] Produce regenerable figures and the research report.
 
 Track progress by completed milestones. Extensions follow the reproducible core.

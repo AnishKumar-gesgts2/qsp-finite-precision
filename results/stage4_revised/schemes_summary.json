@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "master_seed": 2026121404,
+  "n_draws": 40,
+  "n_dither": 60,
+  "lists": 42,
+  "bits": [
+    12,
+    16,
+    20,
+    24,
+    28,
+    32
+  ],
+  "schemes": [
+    "sym_corrected",
+    "sym_sigma_delta",
+    "dither"
+  ],
+  "grid": "fit",
+  "draw_rows": 66276,
+  "configurations": 1512,
+  "missing_chunks": [],
+  "dither_realizations": 30240,
+  "distinct_dither_seeds": 30240,
+  "distinct_h_seeds_h_ensemble": 15120,
+  "octave_violations": 0,
+  "crosscheck_vs_ensemble_draws": {
+    "values": 61992,
+    "max_rel_diff": 0.0
+  },
+  "numpy": "2.4.6",
+  "seed_rule": "h: as 4.4, SeedSequence(master,(list_index,bits,draw)); dither noise: u~U[-1/2,1/2) from default_rng(SeedSequence(master,(list_index,bits,draw,design)).generate_state(1,uint64)[0]), design 1 = h_ensemble, 2 = binary_grid",
+  "source_hashes": {
+    "experiments/stage4_revised/run_new_schemes.py": "4d5509c0b41e84d271bf302b2ef26cc47b77e0c62655cb2e97b941b647434e61",
+    "experiments/stage4_revised/new_schemes.py": "00a014563db65aeaed7c36ede0c28049355b8bbc8ffbaee32b74c6460b73199b",
+    "experiments/stage4_revised/ensemble_common.py": "e7afd305db42680109e7233a34d23565e9d25c376c1a88d3e1c35aba621762cd",
+    "experiments/stage4_revised/run_ensembles.py": "4dcb649c26bbb5c386c311abe60340328eee3f6c03ce72b87cdc7268caac0b21",
+    "experiments/stage4_revised/revised_common.py": "ed809f9cef0054bb0dc490312424e6308cead8949089914ca67a76901be791e1",
+    "src/qsp_finite_precision/stage1/forward.py": "d73028da8ec4942c042bcb4c612d179e3968cb2075dac051e65c3080af6068b9",
+    "src/qsp_finite_precision/stage3.py": "01a135cb6818f888523c48aa69223892fd6f79aa340e8a694f861c71fb1b83f1",
+    "results/stage2/summary.json": "e02c6693d1828e9d142b816e17a32d4af49da5464f96c30992acd35cf83606c3"
+  },
+  "ensembles_new_schemes_csv_sha256": "b1596c8fe5ca9e916d805a3b15fc312801926426c6d6caa52f9fa7ae9666104b"
+}

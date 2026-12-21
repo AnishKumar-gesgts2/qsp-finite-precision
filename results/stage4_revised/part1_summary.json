@@ -1,0 +1,154 @@
+{
+  "schema_version": 1,
+  "configurations": 756,
+  "seconds": 33.4,
+  "workers": 8,
+  "numpy": "2.4.6",
+  "reproduction": {
+    "compared_values": 4536,
+    "failures": [],
+    "max_abs_diff": 3.991530955586853e-15,
+    "max_rel_diff": 2.852534384092899e-07,
+    "exact_equal_values": 416,
+    "point_count_mismatches": 0,
+    "passed": true,
+    "tolerance": {
+      "absolute": 2e-12,
+      "relative": 2e-09
+    },
+    "reference": "results\\stage4\\measurements.csv",
+    "reference_sha256": "de5d22e62de9dbbfb6e4a2c2fb38b417e9d6daaf23ad6668939b39dd0cb9f31f"
+  },
+  "grid_comparison": {
+    "standard_over_old_unitary_max": {
+      "min": 0.9941750441516795,
+      "median": 1.0,
+      "max": 1.0044914415082504,
+      "rows_changed": 322
+    },
+    "fit_over_old_unitary_max": {
+      "min": 0.9995860231090581,
+      "median": 1.0000045144174057,
+      "max": 1.0054002232454118,
+      "rows_changed": 520
+    },
+    "standard_over_old_unitary_application_max": {
+      "min": 0.9941750441516795,
+      "median": 1.0,
+      "max": 1.0044914415082504,
+      "rows_changed": 322
+    },
+    "fit_over_old_unitary_application_max": {
+      "min": 0.9995860231090581,
+      "median": 1.0000051978656816,
+      "max": 1.0054002232454118,
+      "rows_changed": 516
+    },
+    "standard_over_old_matrix_element_max": {
+      "min": 0.9936053038868113,
+      "median": 1.0,
+      "max": 1.0058430825842357,
+      "rows_changed": 320
+    },
+    "fit_over_old_matrix_element_max": {
+      "min": 0.9996315785812439,
+      "median": 1.0000233486947803,
+      "max": 1.0063630823940468,
+      "rows_changed": 506
+    },
+    "standard_over_old_matrix_element_application_max": {
+      "min": 0.9936053038868113,
+      "median": 1.0,
+      "max": 1.0058430825842357,
+      "rows_changed": 320
+    },
+    "fit_over_old_matrix_element_application_max": {
+      "min": 0.9996656876604639,
+      "median": 1.000036451250532,
+      "max": 1.0063630823940468,
+      "rows_changed": 504
+    },
+    "standard_over_old_readout_max": {
+      "min": 0.9919060142306066,
+      "median": 1.0,
+      "max": 1.0079475963530975,
+      "rows_changed": 324
+    },
+    "fit_over_old_readout_max": {
+      "min": 0.9993096870064816,
+      "median": 1.0000715113952416,
+      "max": 1.0080400726246332,
+      "rows_changed": 516
+    },
+    "standard_over_old_readout_application_max": {
+      "min": 0.993273360710066,
+      "median": 1.0,
+      "max": 1.0057989485695238,
+      "rows_changed": 322
+    },
+    "fit_over_old_readout_application_max": {
+      "min": 0.9993096870064816,
+      "median": 1.0000678615451413,
+      "max": 1.0062894708724937,
+      "rows_changed": 512
+    }
+  },
+  "fit_over_old_global_max": {
+    "min": 0.9993096870064816,
+    "max": 1.0080400726246332
+  },
+  "certified_factors": {
+    "old": {
+      "min": 1.0155787834235601,
+      "max": 1.1863516872641446
+    },
+    "standard": {
+      "min": 1.0155787834235601,
+      "max": 1.1859545936814013
+    },
+    "fit": {
+      "min": 1.0155787834235601,
+      "max": 1.0498773114064401
+    }
+  },
+  "cross_grid_certificate_check": {
+    "violations": 0,
+    "examples": [],
+    "slack": {
+      "absolute": 1e-12,
+      "relative": 1e-09
+    }
+  },
+  "palindrome": {
+    "rounded_palindromic": 310,
+    "total": 756,
+    "nearest": {
+      "palindromic": 252,
+      "of": 252,
+      "max_mismatch_fraction": 0.0,
+      "mean_mismatch_fraction": 0.0
+    },
+    "corrected": {
+      "palindromic": 38,
+      "of": 252,
+      "max_mismatch_fraction": 0.18181818181818182,
+      "mean_mismatch_fraction": 0.03694570319738847
+    },
+    "sigma_delta": {
+      "palindromic": 20,
+      "of": 252,
+      "max_mismatch_fraction": 0.6585365853658537,
+      "mean_mismatch_fraction": 0.3111716852329658
+    },
+    "pyqsp_baseline_max_asymmetry": 0.0,
+    "python_qsppack_baseline_max_asymmetry": 0.0
+  },
+  "certificate_m": "m = d (polynomial degree; d+1 phases), N = Lobatto points - 1",
+  "source_hashes": {
+    "experiments/stage4_revised/run_part1.py": "325983b4f9fd1f28af09468a6ba0ee751e7f27bc5d2c446aea3879d0f9216279",
+    "experiments/stage4_revised/revised_common.py": "ed809f9cef0054bb0dc490312424e6308cead8949089914ca67a76901be791e1",
+    "src/qsp_finite_precision/stage1/forward.py": "d73028da8ec4942c042bcb4c612d179e3968cb2075dac051e65c3080af6068b9",
+    "src/qsp_finite_precision/stage3.py": "01a135cb6818f888523c48aa69223892fd6f79aa340e8a694f861c71fb1b83f1",
+    "results/stage2/summary.json": "e02c6693d1828e9d142b816e17a32d4af49da5464f96c30992acd35cf83606c3"
+  }
+}
